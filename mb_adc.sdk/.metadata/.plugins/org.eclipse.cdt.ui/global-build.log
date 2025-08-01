@@ -1,0 +1,728 @@
+12:17:20 **** Build of project mbadc_bsp ****
+make -k all 
+"Running Make include in microblaze_0/libsrc/bram_v4_2/src"
+make -C microblaze_0/libsrc/bram_v4_2/src -s include  "SHELL=CMD" "COMPILER=mb-gcc" "ARCHIVER=mb-ar" "COMPILER_FLAGS= -O2 -c -mcpu=v10.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-ffunction-sections -fdata-sections -Wall -Wextra"
+"Running Make include in microblaze_0/libsrc/cpu_v2_6/src"
+make -C microblaze_0/libsrc/cpu_v2_6/src -s include  "SHELL=CMD" "COMPILER=mb-gcc" "ARCHIVER=mb-ar" "COMPILER_FLAGS= -O2 -c -mcpu=v10.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-ffunction-sections -fdata-sections -Wall -Wextra"
+"Running Make include in microblaze_0/libsrc/standalone_v6_5/src"
+make -C microblaze_0/libsrc/standalone_v6_5/src -s include  "SHELL=CMD" "COMPILER=mb-gcc" "ARCHIVER=mb-ar" "COMPILER_FLAGS= -O2 -c -mcpu=v10.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-ffunction-sections -fdata-sections -Wall -Wextra"
+"Running Make include in microblaze_0/libsrc/uartlite_v3_2/src"
+make -C microblaze_0/libsrc/uartlite_v3_2/src -s include  "SHELL=CMD" "COMPILER=mb-gcc" "ARCHIVER=mb-ar" "COMPILER_FLAGS= -O2 -c -mcpu=v10.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-ffunction-sections -fdata-sections -Wall -Wextra"
+"Running Make libs in microblaze_0/libsrc/bram_v4_2/src"
+make -C microblaze_0/libsrc/bram_v4_2/src -s libs  "SHELL=CMD" "COMPILER=mb-gcc" "ARCHIVER=mb-ar" "COMPILER_FLAGS= -O2 -c -mcpu=v10.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-ffunction-sections -fdata-sections -Wall -Wextra"
+"Compiling bram"
+mb-ar: creating ../../../lib/libxil.a
+"Running Make libs in microblaze_0/libsrc/cpu_v2_6/src"
+make -C microblaze_0/libsrc/cpu_v2_6/src -s libs  "SHELL=CMD" "COMPILER=mb-gcc" "ARCHIVER=mb-ar" "COMPILER_FLAGS= -O2 -c -mcpu=v10.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-ffunction-sections -fdata-sections -Wall -Wextra"
+"Compiling cpu"
+"Running Make libs in microblaze_0/libsrc/standalone_v6_5/src"
+make -C microblaze_0/libsrc/standalone_v6_5/src -s libs  "SHELL=CMD" "COMPILER=mb-gcc" "ARCHIVER=mb-ar" "COMPILER_FLAGS= -O2 -c -mcpu=v10.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-ffunction-sections -fdata-sections -Wall -Wextra"
+"Compiling standalone";
+"Running Make libs in microblaze_0/libsrc/uartlite_v3_2/src"
+make -C microblaze_0/libsrc/uartlite_v3_2/src -s libs  "SHELL=CMD" "COMPILER=mb-gcc" "ARCHIVER=mb-ar" "COMPILER_FLAGS= -O2 -c -mcpu=v10.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-ffunction-sections -fdata-sections -Wall -Wextra"
+"Compiling uartlite"
+'Finished building libraries'
+
+**** Build of configuration Debug for project mbadc ****
+
+Nothing to build for project mbadc
+12:22:44 **** Auto Build of configuration Debug for project mbadc ****
+make all 
+Building file: ../src/mbadc_my.c
+Invoking: MicroBlaze gcc compiler
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/mbadc_my.o" -I../../mbadc_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/mbadc_my.d" -MT"src/mbadc_my.o" -o "src/mbadc_my.o" "../src/mbadc_my.c"
+Finished building: ../src/mbadc_my.c
+ 
+Building target: mbadc.elf
+Invoking: MicroBlaze gcc linker
+mb-gcc -Wl,-T -Wl,../src/lscript.ld -L../../mbadc_bsp/microblaze_0/lib -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -Wl,--gc-sections -o "mbadc.elf"  ./src/mbadc_my.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+c:/xilinx/vivado/sdk/2017.4/gnu/microblaze/nt/bin/../lib/gcc/microblaze-xilinx-elf/6.2.0/../../../../microblaze-xilinx-elf/lib/le/crtinit.o: In function `_crtinit':
+(.text+0x78): undefined reference to `main'
+collect2.exe: error: ld returned 1 exit status
+make: *** [mbadc.elf] Ошибка 1
+12:47:43 **** Auto Build of configuration Debug for project mbadc ****
+make all 
+Building file: ../src/mbadc_my.c
+Invoking: MicroBlaze gcc compiler
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/mbadc_my.o" -I../../mbadc_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/mbadc_my.d" -MT"src/mbadc_my.o" -o "src/mbadc_my.o" "../src/mbadc_my.c"
+../src/mbadc_my.c: In function 'main':
+../src/mbadc_my.c:21:2: warning: implicit declaration of function 'init_platform' [-Wimplicit-function-declaration]
+  init_platform();
+  ^~~~~~~~~~~~~
+../src/mbadc_my.c:32:2: warning: implicit declaration of function 'XGpio_DiscreteWrite' [-Wimplicit-function-declaration]
+  XGpio_DiscreteWrite(&gpio, 1, led);//Записываем состояние светодиода в
+  ^~~~~~~~~~~~~~~~~~~
+../src/mbadc_my.c:32:23: error: 'gpio' undeclared (first use in this function)
+  XGpio_DiscreteWrite(&gpio, 1, led);//Записываем состояние светодиода в
+                       ^~~~
+../src/mbadc_my.c:32:23: note: each undeclared identifier is reported only once for each function it appears in
+../src/mbadc_my.c:33:1: error: unknown type name 'GPIO'
+ GPIO
+ ^~~~
+../src/mbadc_my.c:34:2: warning: unused variable 'i' [-Wunused-variable]
+  i = 0;//Сбрасываем сётчик
+  ^
+make: *** [src/mbadc_my.o] Ошибка 1
+13:13:38 **** Auto Build of configuration Debug for project mbadc ****
+make all 
+Building file: ../src/mbadc_my.c
+Invoking: MicroBlaze gcc compiler
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/mbadc_my.o" -I../../mbadc_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/mbadc_my.d" -MT"src/mbadc_my.o" -o "src/mbadc_my.o" "../src/mbadc_my.c"
+../src/mbadc_my.c: In function 'main':
+../src/mbadc_my.c:29:13: error: void value not ignored as it ought to be
+  StatusUART =
+             ^
+../src/mbadc_my.c:41:2: warning: implicit declaration of function 'XGpio_DiscreteWrite' [-Wimplicit-function-declaration]
+  XGpio_DiscreteWrite(&gpio, 1, led);//Записываем состояние светодиода в
+  ^~~~~~~~~~~~~~~~~~~
+../src/mbadc_my.c:41:23: error: 'gpio' undeclared (first use in this function)
+  XGpio_DiscreteWrite(&gpio, 1, led);//Записываем состояние светодиода в
+                       ^~~~
+../src/mbadc_my.c:41:23: note: each undeclared identifier is reported only once for each function it appears in
+../src/mbadc_my.c:42:1: error: unknown type name 'GPIO'
+ GPIO
+ ^~~~
+../src/mbadc_my.c:43:2: warning: unused variable 'i' [-Wunused-variable]
+  i = 0;//Сбрасываем сётчик
+  ^
+../src/mbadc_my.c:21:6: warning: variable 'StatusUART' set but not used [-Wunused-but-set-variable]
+  int StatusUART = XST_SUCCESS;
+      ^~~~~~~~~~
+make: *** [src/mbadc_my.o] Ошибка 1
+13:14:02 **** Auto Build of configuration Debug for project mbadc ****
+make all 
+Building file: ../src/mbadc_my.c
+Invoking: MicroBlaze gcc compiler
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/mbadc_my.o" -I../../mbadc_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/mbadc_my.d" -MT"src/mbadc_my.o" -o "src/mbadc_my.o" "../src/mbadc_my.c"
+../src/mbadc_my.c: In function 'main':
+../src/mbadc_my.c:29:13: error: void value not ignored as it ought to be
+  StatusUART =
+             ^
+../src/mbadc_my.c:41:2: warning: implicit declaration of function 'XGpio_DiscreteWrite' [-Wimplicit-function-declaration]
+  XGpio_DiscreteWrite(&gpio, 1, led);//Записываем состояние светодиода в
+  ^~~~~~~~~~~~~~~~~~~
+../src/mbadc_my.c:41:23: error: 'gpio' undeclared (first use in this function)
+  XGpio_DiscreteWrite(&gpio, 1, led);//Записываем состояние светодиода в
+                       ^~~~
+../src/mbadc_my.c:41:23: note: each undeclared identifier is reported only once for each function it appears in
+../src/mbadc_my.c:42:1: error: unknown type name 'GPIO'
+ GPIO
+ ^~~~
+../src/mbadc_my.c:43:2: warning: unused variable 'i' [-Wunused-variable]
+  i = 0;//Сбрасываем сётчик
+  ^
+../src/mbadc_my.c:21:6: warning: variable 'StatusUART' set but not used [-Wunused-but-set-variable]
+  int StatusUART = XST_SUCCESS;
+      ^~~~~~~~~~
+make: *** [src/mbadc_my.o] Ошибка 1
+13:14:12 **** Auto Build of configuration Debug for project mbadc ****
+make all 
+Building file: ../src/mbadc_my.c
+Invoking: MicroBlaze gcc compiler
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/mbadc_my.o" -I../../mbadc_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/mbadc_my.d" -MT"src/mbadc_my.o" -o "src/mbadc_my.o" "../src/mbadc_my.c"
+../src/mbadc_my.c: In function 'main':
+../src/mbadc_my.c:29:13: error: void value not ignored as it ought to be
+  StatusUART =
+             ^
+../src/mbadc_my.c:41:2: warning: implicit declaration of function 'XGpio_DiscreteWrite' [-Wimplicit-function-declaration]
+  XGpio_DiscreteWrite(&gpio, 1, led);//Записываем состояние светодиода в
+  ^~~~~~~~~~~~~~~~~~~
+../src/mbadc_my.c:41:23: error: 'gpio' undeclared (first use in this function)
+  XGpio_DiscreteWrite(&gpio, 1, led);//Записываем состояние светодиода в
+                       ^~~~
+../src/mbadc_my.c:41:23: note: each undeclared identifier is reported only once for each function it appears in
+../src/mbadc_my.c:42:1: error: unknown type name 'GPIO'
+ GPIO
+ ^~~~
+../src/mbadc_my.c:43:2: warning: unused variable 'i' [-Wunused-variable]
+  i = 0;//Сбрасываем сётчик
+  ^
+../src/mbadc_my.c:21:6: warning: variable 'StatusUART' set but not used [-Wunused-but-set-variable]
+  int StatusUART = XST_SUCCESS;
+      ^~~~~~~~~~
+make: *** [src/mbadc_my.o] Ошибка 1
+13:18:25 **** Auto Build of configuration Debug for project mbadc ****
+make all 
+Building file: ../src/mbadc_my.c
+Invoking: MicroBlaze gcc compiler
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/mbadc_my.o" -I../../mbadc_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/mbadc_my.d" -MT"src/mbadc_my.o" -o "src/mbadc_my.o" "../src/mbadc_my.c"
+../src/mbadc_my.c: In function 'main':
+../src/mbadc_my.c:46:2: warning: implicit declaration of function 'XGpio_DiscreteWrite' [-Wimplicit-function-declaration]
+  XGpio_DiscreteWrite(&gpio, 1, led);//Записываем состояние светодиода в
+  ^~~~~~~~~~~~~~~~~~~
+../src/mbadc_my.c:46:23: error: 'gpio' undeclared (first use in this function)
+  XGpio_DiscreteWrite(&gpio, 1, led);//Записываем состояние светодиода в
+                       ^~~~
+../src/mbadc_my.c:46:23: note: each undeclared identifier is reported only once for each function it appears in
+../src/mbadc_my.c:47:1: error: unknown type name 'GPIO'
+ GPIO
+ ^~~~
+../src/mbadc_my.c:48:2: warning: unused variable 'i' [-Wunused-variable]
+  i = 0;//Сбрасываем сётчик
+  ^
+../src/mbadc_my.c:21:6: warning: unused variable 'StatusUART' [-Wunused-variable]
+  int StatusUART = XST_SUCCESS;
+      ^~~~~~~~~~
+make: *** [src/mbadc_my.o] Ошибка 1
+13:18:43 **** Auto Build of configuration Debug for project mbadc ****
+make all 
+Building file: ../src/mbadc_my.c
+Invoking: MicroBlaze gcc compiler
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/mbadc_my.o" -I../../mbadc_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/mbadc_my.d" -MT"src/mbadc_my.o" -o "src/mbadc_my.o" "../src/mbadc_my.c"
+../src/mbadc_my.c: In function 'main':
+../src/mbadc_my.c:46:2: warning: implicit declaration of function 'XGpio_DiscreteWrite' [-Wimplicit-function-declaration]
+  XGpio_DiscreteWrite(&gpio, 1, led);//Записываем состояние светодиода в
+  ^~~~~~~~~~~~~~~~~~~
+../src/mbadc_my.c:46:23: error: 'gpio' undeclared (first use in this function)
+  XGpio_DiscreteWrite(&gpio, 1, led);//Записываем состояние светодиода в
+                       ^~~~
+../src/mbadc_my.c:46:23: note: each undeclared identifier is reported only once for each function it appears in
+../src/mbadc_my.c:47:1: error: unknown type name 'GPIO'
+ GPIO
+ ^~~~
+../src/mbadc_my.c:48:2: warning: unused variable 'i' [-Wunused-variable]
+  i = 0;//Сбрасываем сётчик
+  ^
+make: *** [src/mbadc_my.o] Ошибка 1
+13:21:38 **** Auto Build of configuration Debug for project mbadc ****
+make all 
+Building file: ../src/mbadc_my.c
+Invoking: MicroBlaze gcc compiler
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/mbadc_my.o" -I../../mbadc_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/mbadc_my.d" -MT"src/mbadc_my.o" -o "src/mbadc_my.o" "../src/mbadc_my.c"
+../src/mbadc_my.c: In function 'main':
+../src/mbadc_my.c:45:36: error: 'full_status' undeclared (first use in this function)
+   xil_printf("full_status=%d\n\r", full_status);
+                                    ^~~~~~~~~~~
+../src/mbadc_my.c:45:36: note: each undeclared identifier is reported only once for each function it appears in
+make: *** [src/mbadc_my.o] Ошибка 1
+13:22:18 **** Auto Build of configuration Debug for project mbadc ****
+make all 
+Building file: ../src/mbadc_my.c
+Invoking: MicroBlaze gcc compiler
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/mbadc_my.o" -I../../mbadc_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/mbadc_my.d" -MT"src/mbadc_my.o" -o "src/mbadc_my.o" "../src/mbadc_my.c"
+Finished building: ../src/mbadc_my.c
+ 
+Building target: mbadc.elf
+Invoking: MicroBlaze gcc linker
+mb-gcc -Wl,-T -Wl,../src/lscript.ld -L../../mbadc_bsp/microblaze_0/lib -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -Wl,--gc-sections -o "mbadc.elf"  ./src/mbadc_my.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+Finished building target: mbadc.elf
+ 
+Invoking: MicroBlaze Print Size
+mb-size mbadc.elf  |tee "mbadc.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+   5620	    288	   3108	   9016	   2338	mbadc.elf
+Finished building: mbadc.elf.size
+ 
+14:12:32 **** Incremental Build of configuration Debug for project mbadc ****
+make all 
+make: Цель `all' не требует выполнения команд.
+14:14:20 **** Auto Build of configuration Debug for project mbadc ****
+make all 
+Building file: ../src/mbadc_my.c
+Invoking: MicroBlaze gcc compiler
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/mbadc_my.o" -I../../mbadc_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/mbadc_my.d" -MT"src/mbadc_my.o" -o "src/mbadc_my.o" "../src/mbadc_my.c"
+Finished building: ../src/mbadc_my.c
+ 
+Building target: mbadc.elf
+Invoking: MicroBlaze gcc linker
+mb-gcc -Wl,-T -Wl,../src/lscript.ld -L../../mbadc_bsp/microblaze_0/lib -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -Wl,--gc-sections -o "mbadc.elf"  ./src/mbadc_my.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+Finished building target: mbadc.elf
+ 
+Invoking: MicroBlaze Print Size
+mb-size mbadc.elf  |tee "mbadc.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+   5620	    288	   3108	   9016	   2338	mbadc.elf
+Finished building: mbadc.elf.size
+ 
+14:17:01 **** Auto Build of configuration Debug for project mbadc ****
+make all 
+Building file: ../src/mbadc_my.c
+Invoking: MicroBlaze gcc compiler
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/mbadc_my.o" -I../../mbadc_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/mbadc_my.d" -MT"src/mbadc_my.o" -o "src/mbadc_my.o" "../src/mbadc_my.c"
+../src/mbadc_my.c: In function 'main':
+../src/mbadc_my.c:21:6: warning: unused variable 'bram_status' [-Wunused-variable]
+  u32 bram_status;
+      ^~~~~~~~~~~
+Finished building: ../src/mbadc_my.c
+ 
+Building target: mbadc.elf
+Invoking: MicroBlaze gcc linker
+mb-gcc -Wl,-T -Wl,../src/lscript.ld -L../../mbadc_bsp/microblaze_0/lib -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -Wl,--gc-sections -o "mbadc.elf"  ./src/mbadc_my.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+Finished building target: mbadc.elf
+ 
+Invoking: MicroBlaze Print Size
+mb-size mbadc.elf  |tee "mbadc.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+   5620	    288	   3108	   9016	   2338	mbadc.elf
+Finished building: mbadc.elf.size
+ 
+14:20:51 **** Auto Build of configuration Debug for project mbadc ****
+make all 
+Building file: ../src/mbadc_my.c
+Invoking: MicroBlaze gcc compiler
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/mbadc_my.o" -I../../mbadc_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/mbadc_my.d" -MT"src/mbadc_my.o" -o "src/mbadc_my.o" "../src/mbadc_my.c"
+../src/mbadc_my.c: In function 'main':
+../src/mbadc_my.c:34:14: error: void value not ignored as it ought to be
+  bram_status =
+              ^
+../src/mbadc_my.c:22:6: warning: variable 'bram_status' set but not used [-Wunused-but-set-variable]
+  u32 bram_status;
+      ^~~~~~~~~~~
+../src/mbadc_my.c:21:16: warning: unused variable 'Config_bram' [-Wunused-variable]
+  XBram_Config *Config_bram;
+                ^~~~~~~~~~~
+make: *** [src/mbadc_my.o] Ошибка 1
+14:21:58 **** Auto Build of configuration Debug for project mbadc ****
+make all 
+Building file: ../src/mbadc_my.c
+Invoking: MicroBlaze gcc compiler
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/mbadc_my.o" -I../../mbadc_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/mbadc_my.d" -MT"src/mbadc_my.o" -o "src/mbadc_my.o" "../src/mbadc_my.c"
+../src/mbadc_my.c: In function 'main':
+../src/mbadc_my.c:34:2: error: 'Config' undeclared (first use in this function)
+  Config = XUartPs_LookupConfig(XPAR_XUARTPS_0_DEVICE_ID);
+  ^~~~~~
+../src/mbadc_my.c:34:2: note: each undeclared identifier is reported only once for each function it appears in
+../src/mbadc_my.c:34:11: warning: implicit declaration of function 'XUartPs_LookupConfig' [-Wimplicit-function-declaration]
+  Config = XUartPs_LookupConfig(XPAR_XUARTPS_0_DEVICE_ID);
+           ^~~~~~~~~~~~~~~~~~~~
+../src/mbadc_my.c:34:32: error: 'XPAR_XUARTPS_0_DEVICE_ID' undeclared (first use in this function)
+  Config = XUartPs_LookupConfig(XPAR_XUARTPS_0_DEVICE_ID);
+                                ^~~~~~~~~~~~~~~~~~~~~~~~
+../src/mbadc_my.c:38:14: error: void value not ignored as it ought to be
+  bram_status =
+              ^
+../src/mbadc_my.c:22:6: warning: variable 'bram_status' set but not used [-Wunused-but-set-variable]
+  u32 bram_status;
+      ^~~~~~~~~~~
+../src/mbadc_my.c:21:16: warning: unused variable 'Config_bram' [-Wunused-variable]
+  XBram_Config *Config_bram;
+                ^~~~~~~~~~~
+make: *** [src/mbadc_my.o] Ошибка 1
+14:25:58 **** Auto Build of configuration Debug for project mbadc ****
+make all 
+Building file: ../src/mbadc_my.c
+Invoking: MicroBlaze gcc compiler
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/mbadc_my.o" -I../../mbadc_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/mbadc_my.d" -MT"src/mbadc_my.o" -o "src/mbadc_my.o" "../src/mbadc_my.c"
+../src/mbadc_my.c: In function 'main':
+../src/mbadc_my.c:39:14: error: void value not ignored as it ought to be
+  bram_status =
+              ^
+../src/mbadc_my.c:22:6: warning: variable 'bram_status' set but not used [-Wunused-but-set-variable]
+  u32 bram_status;
+      ^~~~~~~~~~~
+make: *** [src/mbadc_my.o] Ошибка 1
+15:58:14 **** Auto Build of configuration Debug for project mbadc ****
+make all 
+Building file: ../src/mbadc_my.c
+Invoking: MicroBlaze gcc compiler
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/mbadc_my.o" -I../../mbadc_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/mbadc_my.d" -MT"src/mbadc_my.o" -o "src/mbadc_my.o" "../src/mbadc_my.c"
+../src/mbadc_my.c: In function 'main':
+../src/mbadc_my.c:40:14: error: void value not ignored as it ought to be
+  bram_status =
+              ^
+../src/mbadc_my.c:52:2: error: 'word2' undeclared (first use in this function)
+  word2 = Xil_In32(XPAR_AXI_BRAM_CTRL_0_S_AXI_BASEADDR + 8);
+  ^~~~~
+../src/mbadc_my.c:52:2: note: each undeclared identifier is reported only once for each function it appears in
+../src/mbadc_my.c:23:6: warning: variable 'word_bram' set but not used [-Wunused-but-set-variable]
+  int word_bram = 0;
+      ^~~~~~~~~
+../src/mbadc_my.c:22:6: warning: variable 'bram_status' set but not used [-Wunused-but-set-variable]
+  u32 bram_status = 0;
+      ^~~~~~~~~~~
+make: *** [src/mbadc_my.o] Ошибка 1
+15:58:20 **** Auto Build of configuration Debug for project mbadc ****
+make all 
+Building file: ../src/mbadc_my.c
+Invoking: MicroBlaze gcc compiler
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/mbadc_my.o" -I../../mbadc_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/mbadc_my.d" -MT"src/mbadc_my.o" -o "src/mbadc_my.o" "../src/mbadc_my.c"
+../src/mbadc_my.c: In function 'main':
+../src/mbadc_my.c:52:2: error: 'word2' undeclared (first use in this function)
+  word2 = Xil_In32(XPAR_AXI_BRAM_CTRL_0_S_AXI_BASEADDR + 8);
+  ^~~~~
+../src/mbadc_my.c:52:2: note: each undeclared identifier is reported only once for each function it appears in
+../src/mbadc_my.c:23:6: warning: variable 'word_bram' set but not used [-Wunused-but-set-variable]
+  int word_bram = 0;
+      ^~~~~~~~~
+../src/mbadc_my.c:22:6: warning: unused variable 'bram_status' [-Wunused-variable]
+  u32 bram_status = 0;
+      ^~~~~~~~~~~
+make: *** [src/mbadc_my.o] Ошибка 1
+15:58:37 **** Auto Build of configuration Debug for project mbadc ****
+make all 
+Building file: ../src/mbadc_my.c
+Invoking: MicroBlaze gcc compiler
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/mbadc_my.o" -I../../mbadc_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/mbadc_my.d" -MT"src/mbadc_my.o" -o "src/mbadc_my.o" "../src/mbadc_my.c"
+../src/mbadc_my.c: In function 'main':
+../src/mbadc_my.c:23:6: warning: variable 'word_bram' set but not used [-Wunused-but-set-variable]
+  int word_bram = 0;
+      ^~~~~~~~~
+../src/mbadc_my.c:22:6: warning: unused variable 'bram_status' [-Wunused-variable]
+  u32 bram_status = 0;
+      ^~~~~~~~~~~
+Finished building: ../src/mbadc_my.c
+ 
+Building target: mbadc.elf
+Invoking: MicroBlaze gcc linker
+mb-gcc -Wl,-T -Wl,../src/lscript.ld -L../../mbadc_bsp/microblaze_0/lib -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -Wl,--gc-sections -o "mbadc.elf"  ./src/mbadc_my.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+Finished building target: mbadc.elf
+ 
+Invoking: MicroBlaze Print Size
+mb-size mbadc.elf  |tee "mbadc.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+   5852	    492	   3112	   9456	   24f0	mbadc.elf
+Finished building: mbadc.elf.size
+ 
+16:18:08 **** Auto Build of configuration Debug for project mbadc ****
+make all 
+Building file: ../src/mbadc_my.c
+Invoking: MicroBlaze gcc compiler
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/mbadc_my.o" -I../../mbadc_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/mbadc_my.d" -MT"src/mbadc_my.o" -o "src/mbadc_my.o" "../src/mbadc_my.c"
+../src/mbadc_my.c: In function 'main':
+../src/mbadc_my.c:48:4: warning: operation on 'j' may be undefined [-Wsequence-point]
+  j = j++;
+  ~~^~~~~
+../src/mbadc_my.c:51:2: error: expected expression before 'if'
+  if(j == 9){
+  ^~
+../src/mbadc_my.c:22:16: warning: variable 'word_adc2' set but not used [-Wunused-but-set-variable]
+  s8 word_adc1, word_adc2;
+                ^~~~~~~~~
+../src/mbadc_my.c:22:5: warning: variable 'word_adc1' set but not used [-Wunused-but-set-variable]
+  s8 word_adc1, word_adc2;
+     ^~~~~~~~~
+../src/mbadc_my.c:21:6: warning: variable 'word_bram' set but not used [-Wunused-but-set-variable]
+  int word_bram = 0;
+      ^~~~~~~~~
+make: *** [src/mbadc_my.o] Ошибка 1
+16:18:42 **** Auto Build of configuration Debug for project mbadc ****
+make all 
+Building file: ../src/mbadc_my.c
+Invoking: MicroBlaze gcc compiler
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/mbadc_my.o" -I../../mbadc_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/mbadc_my.d" -MT"src/mbadc_my.o" -o "src/mbadc_my.o" "../src/mbadc_my.c"
+../src/mbadc_my.c: In function 'main':
+../src/mbadc_my.c:48:4: warning: operation on 'j' may be undefined [-Wsequence-point]
+  j = j++;
+  ~~^~~~~
+../src/mbadc_my.c:22:16: warning: variable 'word_adc2' set but not used [-Wunused-but-set-variable]
+  s8 word_adc1, word_adc2;
+                ^~~~~~~~~
+../src/mbadc_my.c:22:5: warning: variable 'word_adc1' set but not used [-Wunused-but-set-variable]
+  s8 word_adc1, word_adc2;
+     ^~~~~~~~~
+Finished building: ../src/mbadc_my.c
+ 
+Building target: mbadc.elf
+Invoking: MicroBlaze gcc linker
+mb-gcc -Wl,-T -Wl,../src/lscript.ld -L../../mbadc_bsp/microblaze_0/lib -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -Wl,--gc-sections -o "mbadc.elf"  ./src/mbadc_my.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+Finished building target: mbadc.elf
+ 
+Invoking: MicroBlaze Print Size
+mb-size mbadc.elf  |tee "mbadc.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+   5924	    492	   3112	   9528	   2538	mbadc.elf
+Finished building: mbadc.elf.size
+ 
+16:19:00 **** Auto Build of configuration Debug for project mbadc ****
+make all 
+Building file: ../src/mbadc_my.c
+Invoking: MicroBlaze gcc compiler
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/mbadc_my.o" -I../../mbadc_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/mbadc_my.d" -MT"src/mbadc_my.o" -o "src/mbadc_my.o" "../src/mbadc_my.c"
+../src/mbadc_my.c: In function 'main':
+../src/mbadc_my.c:22:16: warning: variable 'word_adc2' set but not used [-Wunused-but-set-variable]
+  s8 word_adc1, word_adc2;
+                ^~~~~~~~~
+../src/mbadc_my.c:22:5: warning: variable 'word_adc1' set but not used [-Wunused-but-set-variable]
+  s8 word_adc1, word_adc2;
+     ^~~~~~~~~
+Finished building: ../src/mbadc_my.c
+ 
+Building target: mbadc.elf
+Invoking: MicroBlaze gcc linker
+mb-gcc -Wl,-T -Wl,../src/lscript.ld -L../../mbadc_bsp/microblaze_0/lib -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -Wl,--gc-sections -o "mbadc.elf"  ./src/mbadc_my.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+Finished building target: mbadc.elf
+ 
+Invoking: MicroBlaze Print Size
+mb-size mbadc.elf  |tee "mbadc.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+   5920	    492	   3108	   9520	   2530	mbadc.elf
+Finished building: mbadc.elf.size
+ 
+16:20:16 **** Auto Build of configuration Debug for project mbadc ****
+make all 
+Building file: ../src/mbadc_my.c
+Invoking: MicroBlaze gcc compiler
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/mbadc_my.o" -I../../mbadc_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/mbadc_my.d" -MT"src/mbadc_my.o" -o "src/mbadc_my.o" "../src/mbadc_my.c"
+Finished building: ../src/mbadc_my.c
+ 
+Building target: mbadc.elf
+Invoking: MicroBlaze gcc linker
+mb-gcc -Wl,-T -Wl,../src/lscript.ld -L../../mbadc_bsp/microblaze_0/lib -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -Wl,--gc-sections -o "mbadc.elf"  ./src/mbadc_my.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+Finished building target: mbadc.elf
+ 
+Invoking: MicroBlaze Print Size
+mb-size mbadc.elf  |tee "mbadc.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+   5936	    492	   3108	   9536	   2540	mbadc.elf
+Finished building: mbadc.elf.size
+ 
+16:21:17 **** Auto Build of configuration Debug for project mbadc ****
+make all 
+Building file: ../src/mbadc_my.c
+Invoking: MicroBlaze gcc compiler
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/mbadc_my.o" -I../../mbadc_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/mbadc_my.d" -MT"src/mbadc_my.o" -o "src/mbadc_my.o" "../src/mbadc_my.c"
+Finished building: ../src/mbadc_my.c
+ 
+Building target: mbadc.elf
+Invoking: MicroBlaze gcc linker
+mb-gcc -Wl,-T -Wl,../src/lscript.ld -L../../mbadc_bsp/microblaze_0/lib -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -Wl,--gc-sections -o "mbadc.elf"  ./src/mbadc_my.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+Finished building target: mbadc.elf
+ 
+Invoking: MicroBlaze Print Size
+mb-size mbadc.elf  |tee "mbadc.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+   5936	    492	   3108	   9536	   2540	mbadc.elf
+Finished building: mbadc.elf.size
+ 
+16:31:44 **** Auto Build of configuration Debug for project mbadc ****
+make all 
+Building file: ../src/mbadc_my.c
+Invoking: MicroBlaze gcc compiler
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/mbadc_my.o" -I../../mbadc_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/mbadc_my.d" -MT"src/mbadc_my.o" -o "src/mbadc_my.o" "../src/mbadc_my.c"
+../src/mbadc_my.c: In function 'main':
+../src/mbadc_my.c:51:12: warning: statement with no effect [-Wunused-value]
+   word_bram>>16;
+   ~~~~~~~~~^~~~
+Finished building: ../src/mbadc_my.c
+ 
+Building target: mbadc.elf
+Invoking: MicroBlaze gcc linker
+mb-gcc -Wl,-T -Wl,../src/lscript.ld -L../../mbadc_bsp/microblaze_0/lib -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -Wl,--gc-sections -o "mbadc.elf"  ./src/mbadc_my.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+Finished building target: mbadc.elf
+ 
+Invoking: MicroBlaze Print Size
+mb-size mbadc.elf  |tee "mbadc.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+   5936	    492	   3108	   9536	   2540	mbadc.elf
+Finished building: mbadc.elf.size
+ 
+16:32:06 **** Auto Build of configuration Debug for project mbadc ****
+make all 
+Building file: ../src/mbadc_my.c
+Invoking: MicroBlaze gcc compiler
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/mbadc_my.o" -I../../mbadc_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/mbadc_my.d" -MT"src/mbadc_my.o" -o "src/mbadc_my.o" "../src/mbadc_my.c"
+Finished building: ../src/mbadc_my.c
+ 
+Building target: mbadc.elf
+Invoking: MicroBlaze gcc linker
+mb-gcc -Wl,-T -Wl,../src/lscript.ld -L../../mbadc_bsp/microblaze_0/lib -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -Wl,--gc-sections -o "mbadc.elf"  ./src/mbadc_my.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+Finished building target: mbadc.elf
+ 
+Invoking: MicroBlaze Print Size
+mb-size mbadc.elf  |tee "mbadc.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+   6012	    492	   3112	   9616	   2590	mbadc.elf
+Finished building: mbadc.elf.size
+ 
+16:33:39 **** Auto Build of configuration Debug for project mbadc ****
+make all 
+Building file: ../src/mbadc_my.c
+Invoking: MicroBlaze gcc compiler
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/mbadc_my.o" -I../../mbadc_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/mbadc_my.d" -MT"src/mbadc_my.o" -o "src/mbadc_my.o" "../src/mbadc_my.c"
+Finished building: ../src/mbadc_my.c
+ 
+Building target: mbadc.elf
+Invoking: MicroBlaze gcc linker
+mb-gcc -Wl,-T -Wl,../src/lscript.ld -L../../mbadc_bsp/microblaze_0/lib -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -Wl,--gc-sections -o "mbadc.elf"  ./src/mbadc_my.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+Finished building target: mbadc.elf
+ 
+Invoking: MicroBlaze Print Size
+mb-size mbadc.elf  |tee "mbadc.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+   6068	    492	   3112	   9672	   25c8	mbadc.elf
+Finished building: mbadc.elf.size
+ 
+16:43:25 **** Auto Build of configuration Debug for project mbadc ****
+make all 
+Building file: ../src/mbadc_my.c
+Invoking: MicroBlaze gcc compiler
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/mbadc_my.o" -I../../mbadc_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/mbadc_my.d" -MT"src/mbadc_my.o" -o "src/mbadc_my.o" "../src/mbadc_my.c"
+Finished building: ../src/mbadc_my.c
+ 
+Building target: mbadc.elf
+Invoking: MicroBlaze gcc linker
+mb-gcc -Wl,-T -Wl,../src/lscript.ld -L../../mbadc_bsp/microblaze_0/lib -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -Wl,--gc-sections -o "mbadc.elf"  ./src/mbadc_my.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+Finished building target: mbadc.elf
+ 
+Invoking: MicroBlaze Print Size
+mb-size mbadc.elf  |tee "mbadc.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+   6088	    492	   3108	   9688	   25d8	mbadc.elf
+Finished building: mbadc.elf.size
+ 
+16:45:28 **** Auto Build of configuration Debug for project mbadc ****
+make all 
+Building file: ../src/mbadc_my.c
+Invoking: MicroBlaze gcc compiler
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/mbadc_my.o" -I../../mbadc_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/mbadc_my.d" -MT"src/mbadc_my.o" -o "src/mbadc_my.o" "../src/mbadc_my.c"
+../src/mbadc_my.c: In function 'main':
+../src/mbadc_my.c:25:16: warning: unused variable 'Config_bram' [-Wunused-variable]
+  XBram_Config *Config_bram;
+                ^~~~~~~~~~~
+../src/mbadc_my.c:24:20: warning: unused variable 'Config_uart' [-Wunused-variable]
+  XUartLite_Config *Config_uart;
+                    ^~~~~~~~~~~
+Finished building: ../src/mbadc_my.c
+ 
+Building target: mbadc.elf
+Invoking: MicroBlaze gcc linker
+mb-gcc -Wl,-T -Wl,../src/lscript.ld -L../../mbadc_bsp/microblaze_0/lib -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -Wl,--gc-sections -o "mbadc.elf"  ./src/mbadc_my.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+Finished building target: mbadc.elf
+ 
+Invoking: MicroBlaze Print Size
+mb-size mbadc.elf  |tee "mbadc.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+   5796	    272	   3108	   9176	   23d8	mbadc.elf
+Finished building: mbadc.elf.size
+ 
+16:46:11 **** Auto Build of configuration Debug for project mbadc ****
+make all 
+Building file: ../src/mbadc_my.c
+Invoking: MicroBlaze gcc compiler
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/mbadc_my.o" -I../../mbadc_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/mbadc_my.d" -MT"src/mbadc_my.o" -o "src/mbadc_my.o" "../src/mbadc_my.c"
+Finished building: ../src/mbadc_my.c
+ 
+Building target: mbadc.elf
+Invoking: MicroBlaze gcc linker
+mb-gcc -Wl,-T -Wl,../src/lscript.ld -L../../mbadc_bsp/microblaze_0/lib -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -Wl,--gc-sections -o "mbadc.elf"  ./src/mbadc_my.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+Finished building target: mbadc.elf
+ 
+Invoking: MicroBlaze Print Size
+mb-size mbadc.elf  |tee "mbadc.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+   5796	    272	   3108	   9176	   23d8	mbadc.elf
+Finished building: mbadc.elf.size
+ 
+16:46:56 **** Auto Build of configuration Debug for project mbadc ****
+make all 
+Building file: ../src/mbadc_my.c
+Invoking: MicroBlaze gcc compiler
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/mbadc_my.o" -I../../mbadc_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/mbadc_my.d" -MT"src/mbadc_my.o" -o "src/mbadc_my.o" "../src/mbadc_my.c"
+Finished building: ../src/mbadc_my.c
+ 
+Building target: mbadc.elf
+Invoking: MicroBlaze gcc linker
+mb-gcc -Wl,-T -Wl,../src/lscript.ld -L../../mbadc_bsp/microblaze_0/lib -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -Wl,--gc-sections -o "mbadc.elf"  ./src/mbadc_my.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+Finished building target: mbadc.elf
+ 
+Invoking: MicroBlaze Print Size
+mb-size mbadc.elf  |tee "mbadc.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+   5796	    272	   3108	   9176	   23d8	mbadc.elf
+Finished building: mbadc.elf.size
+ 
+16:54:42 **** Auto Build of project mbadc_bsp ****
+make -k all 
+"Running Make include in microblaze_0/libsrc/bram_v4_2/src"
+make -C microblaze_0/libsrc/bram_v4_2/src -s include  "SHELL=CMD" "COMPILER=mb-gcc" "ARCHIVER=mb-ar" "COMPILER_FLAGS= -O2 -c -mcpu=v10.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-ffunction-sections -fdata-sections -Wall -Wextra"
+"Running Make include in microblaze_0/libsrc/cpu_v2_6/src"
+make -C microblaze_0/libsrc/cpu_v2_6/src -s include  "SHELL=CMD" "COMPILER=mb-gcc" "ARCHIVER=mb-ar" "COMPILER_FLAGS= -O2 -c -mcpu=v10.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-ffunction-sections -fdata-sections -Wall -Wextra"
+"Running Make include in microblaze_0/libsrc/standalone_v6_5/src"
+make -C microblaze_0/libsrc/standalone_v6_5/src -s include  "SHELL=CMD" "COMPILER=mb-gcc" "ARCHIVER=mb-ar" "COMPILER_FLAGS= -O2 -c -mcpu=v10.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-ffunction-sections -fdata-sections -Wall -Wextra"
+"Running Make include in microblaze_0/libsrc/uartlite_v3_2/src"
+make -C microblaze_0/libsrc/uartlite_v3_2/src -s include  "SHELL=CMD" "COMPILER=mb-gcc" "ARCHIVER=mb-ar" "COMPILER_FLAGS= -O2 -c -mcpu=v10.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-ffunction-sections -fdata-sections -Wall -Wextra"
+"Running Make libs in microblaze_0/libsrc/bram_v4_2/src"
+make -C microblaze_0/libsrc/bram_v4_2/src -s libs  "SHELL=CMD" "COMPILER=mb-gcc" "ARCHIVER=mb-ar" "COMPILER_FLAGS= -O2 -c -mcpu=v10.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-ffunction-sections -fdata-sections -Wall -Wextra"
+"Compiling bram"
+mb-ar: creating ../../../lib/libxil.a
+"Running Make libs in microblaze_0/libsrc/cpu_v2_6/src"
+make -C microblaze_0/libsrc/cpu_v2_6/src -s libs  "SHELL=CMD" "COMPILER=mb-gcc" "ARCHIVER=mb-ar" "COMPILER_FLAGS= -O2 -c -mcpu=v10.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-ffunction-sections -fdata-sections -Wall -Wextra"
+"Compiling cpu"
+"Running Make libs in microblaze_0/libsrc/standalone_v6_5/src"
+make -C microblaze_0/libsrc/standalone_v6_5/src -s libs  "SHELL=CMD" "COMPILER=mb-gcc" "ARCHIVER=mb-ar" "COMPILER_FLAGS= -O2 -c -mcpu=v10.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-ffunction-sections -fdata-sections -Wall -Wextra"
+"Compiling standalone";
+"Running Make libs in microblaze_0/libsrc/uartlite_v3_2/src"
+make -C microblaze_0/libsrc/uartlite_v3_2/src -s libs  "SHELL=CMD" "COMPILER=mb-gcc" "ARCHIVER=mb-ar" "COMPILER_FLAGS= -O2 -c -mcpu=v10.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-ffunction-sections -fdata-sections -Wall -Wextra"
+"Compiling uartlite"
+'Finished building libraries'
+16:54:45 **** Auto Build of configuration Debug for project mbadc ****
+make all 
+Building file: ../src/mbadc_my.c
+Invoking: MicroBlaze gcc compiler
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/mbadc_my.o" -I../../mbadc_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/mbadc_my.d" -MT"src/mbadc_my.o" -o "src/mbadc_my.o" "../src/mbadc_my.c"
+Finished building: ../src/mbadc_my.c
+ 
+Building target: mbadc.elf
+Invoking: MicroBlaze gcc linker
+mb-gcc -Wl,-T -Wl,../src/lscript.ld -L../../mbadc_bsp/microblaze_0/lib -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -Wl,--gc-sections -o "mbadc.elf"  ./src/mbadc_my.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+Finished building target: mbadc.elf
+ 
+Invoking: MicroBlaze Print Size
+mb-size mbadc.elf  |tee "mbadc.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+   5796	    272	   3108	   9176	   23d8	mbadc.elf
+Finished building: mbadc.elf.size
+ 
+16:55:11 **** Incremental Build of configuration Debug for project mbadc ****
+make all 
+make: Цель `all' не требует выполнения команд.
+16:01:57 **** Auto Build of project mbadc_bsp ****
+make -k all 
+"Running Make include in microblaze_0/libsrc/bram_v4_2/src"
+make -C microblaze_0/libsrc/bram_v4_2/src -s include  "SHELL=CMD" "COMPILER=mb-gcc" "ARCHIVER=mb-ar" "COMPILER_FLAGS= -O2 -c -mcpu=v10.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-ffunction-sections -fdata-sections -Wall -Wextra"
+"Running Make include in microblaze_0/libsrc/cpu_v2_6/src"
+make -C microblaze_0/libsrc/cpu_v2_6/src -s include  "SHELL=CMD" "COMPILER=mb-gcc" "ARCHIVER=mb-ar" "COMPILER_FLAGS= -O2 -c -mcpu=v10.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-ffunction-sections -fdata-sections -Wall -Wextra"
+"Running Make include in microblaze_0/libsrc/standalone_v6_5/src"
+make -C microblaze_0/libsrc/standalone_v6_5/src -s include  "SHELL=CMD" "COMPILER=mb-gcc" "ARCHIVER=mb-ar" "COMPILER_FLAGS= -O2 -c -mcpu=v10.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-ffunction-sections -fdata-sections -Wall -Wextra"
+"Running Make include in microblaze_0/libsrc/uartlite_v3_2/src"
+make -C microblaze_0/libsrc/uartlite_v3_2/src -s include  "SHELL=CMD" "COMPILER=mb-gcc" "ARCHIVER=mb-ar" "COMPILER_FLAGS= -O2 -c -mcpu=v10.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-ffunction-sections -fdata-sections -Wall -Wextra"
+"Running Make libs in microblaze_0/libsrc/bram_v4_2/src"
+make -C microblaze_0/libsrc/bram_v4_2/src -s libs  "SHELL=CMD" "COMPILER=mb-gcc" "ARCHIVER=mb-ar" "COMPILER_FLAGS= -O2 -c -mcpu=v10.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-ffunction-sections -fdata-sections -Wall -Wextra"
+"Compiling bram"
+mb-ar: creating ../../../lib/libxil.a
+"Running Make libs in microblaze_0/libsrc/cpu_v2_6/src"
+make -C microblaze_0/libsrc/cpu_v2_6/src -s libs  "SHELL=CMD" "COMPILER=mb-gcc" "ARCHIVER=mb-ar" "COMPILER_FLAGS= -O2 -c -mcpu=v10.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-ffunction-sections -fdata-sections -Wall -Wextra"
+"Compiling cpu"
+"Running Make libs in microblaze_0/libsrc/standalone_v6_5/src"
+make -C microblaze_0/libsrc/standalone_v6_5/src -s libs  "SHELL=CMD" "COMPILER=mb-gcc" "ARCHIVER=mb-ar" "COMPILER_FLAGS= -O2 -c -mcpu=v10.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-ffunction-sections -fdata-sections -Wall -Wextra"
+"Compiling standalone";
+"Running Make libs in microblaze_0/libsrc/uartlite_v3_2/src"
+make -C microblaze_0/libsrc/uartlite_v3_2/src -s libs  "SHELL=CMD" "COMPILER=mb-gcc" "ARCHIVER=mb-ar" "COMPILER_FLAGS= -O2 -c -mcpu=v10.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-ffunction-sections -fdata-sections -Wall -Wextra"
+"Compiling uartlite"
+'Finished building libraries'
+16:01:59 **** Auto Build of configuration Debug for project mbadc ****
+make all 
+Building file: ../src/mbadc_my.c
+Invoking: MicroBlaze gcc compiler
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/mbadc_my.o" -I../../mbadc_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/mbadc_my.d" -MT"src/mbadc_my.o" -o "src/mbadc_my.o" "../src/mbadc_my.c"
+Finished building: ../src/mbadc_my.c
+ 
+Building target: mbadc.elf
+Invoking: MicroBlaze gcc linker
+mb-gcc -Wl,-T -Wl,../src/lscript.ld -L../../mbadc_bsp/microblaze_0/lib -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -Wl,--gc-sections -o "mbadc.elf"  ./src/mbadc_my.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+Finished building target: mbadc.elf
+ 
+Invoking: MicroBlaze Print Size
+mb-size mbadc.elf  |tee "mbadc.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+   5796	    272	   3108	   9176	   23d8	mbadc.elf
+Finished building: mbadc.elf.size
+ 
+16:29:21 **** Auto Build of configuration Debug for project mbadc ****
+make all 
+Building file: ../src/mbadc_my.c
+Invoking: MicroBlaze gcc compiler
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/mbadc_my.o" -I../../mbadc_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/mbadc_my.d" -MT"src/mbadc_my.o" -o "src/mbadc_my.o" "../src/mbadc_my.c"
+Finished building: ../src/mbadc_my.c
+ 
+Building target: mbadc.elf
+Invoking: MicroBlaze gcc linker
+mb-gcc -Wl,-T -Wl,../src/lscript.ld -L../../mbadc_bsp/microblaze_0/lib -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -Wl,--gc-sections -o "mbadc.elf"  ./src/mbadc_my.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+Finished building target: mbadc.elf
+ 
+Invoking: MicroBlaze Print Size
+mb-size mbadc.elf  |tee "mbadc.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+   5920	    272	   3104	   9296	   2450	mbadc.elf
+Finished building: mbadc.elf.size
+ 

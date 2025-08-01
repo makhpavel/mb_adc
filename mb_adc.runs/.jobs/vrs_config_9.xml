@@ -1,0 +1,5 @@
+<?xml version="1.0"?>
+<Runs Version="1" Minor="0">
+	<Run Id="adc_rx_ilmb_bram_if_cntlr_0_synth_1" LaunchDir="E:/Math_work/mb_adc/mb_adc.runs/adc_rx_ilmb_bram_if_cntlr_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+</Runs>
+

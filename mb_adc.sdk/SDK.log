@@ -1,0 +1,42 @@
+11:46:51 INFO  : Registering command handlers for SDK TCF services
+11:46:51 INFO  : Launching XSCT server: xsct.bat -interactive E:\Math_work\mb_adc\mb_adc.sdk\temp_xsdb_launch_script.tcl
+11:46:52 INFO  : XSCT server has started successfully.
+11:46:52 INFO  : Successfully done setting XSCT server connection channel  
+11:46:52 INFO  : Successfully done setting SDK workspace  
+11:46:52 INFO  : Processing command line option -hwspec E:/Math_work/mb_adc/mb_adc.sdk/adc_rx_wrapper.hdf.
+16:54:27 INFO  : Registering command handlers for SDK TCF services
+16:54:27 INFO  : Launching XSCT server: xsct.bat -interactive E:\Math_work\mb_adc\mb_adc.sdk\temp_xsdb_launch_script.tcl
+16:54:28 INFO  : XSCT server has started successfully.
+16:54:28 INFO  : Successfully done setting XSCT server connection channel  
+16:54:28 INFO  : Successfully done setting SDK workspace  
+16:54:28 INFO  : Processing command line option -hwspec E:/Math_work/mb_adc/mb_adc.sdk/adc_rx_wrapper.hdf.
+16:54:28 INFO  : Checking for hwspec changes in the project adc_rx_wrapper_hw_platform_0.
+16:54:29 INFO  : SDK has detected change in the last modified timestamps for source hardware specification file Source:1750427634101,  Project:1750409102089
+16:54:29 INFO  : The hardware specification for project 'adc_rx_wrapper_hw_platform_0' is different from E:/Math_work/mb_adc/mb_adc.sdk/adc_rx_wrapper.hdf.
+16:54:29 INFO  : Copied contents of E:/Math_work/mb_adc/mb_adc.sdk/adc_rx_wrapper.hdf into \adc_rx_wrapper_hw_platform_0\system.hdf.
+16:54:29 INFO  : Synchronizing projects in the workspace with the hardware platform specification changes.
+16:54:30 INFO  : 
+16:54:31 INFO  : Updating hardware inferred compiler options for mbadc.
+16:54:31 INFO  : Clearing existing target manager status.
+16:54:31 WARN  : Given IPC port value is invalid. Using default port 2350
+16:54:31 WARN  : Given XMD timeout value is invalid. Using default value of 50000
+16:54:33 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+17:43:09 ERROR : Unexpected error while parsing XMD response ?: com.google.gson.JsonSyntaxException: com.google.gson.stream.MalformedJsonException: invalid number or unquoted string near 
+16:01:40 INFO  : Registering command handlers for SDK TCF services
+16:01:40 INFO  : Launching XSCT server: xsct.bat -interactive E:\Math_work\mb_adc\mb_adc.sdk\temp_xsdb_launch_script.tcl
+16:01:41 INFO  : XSCT server has started successfully.
+16:01:41 INFO  : Successfully done setting XSCT server connection channel  
+16:01:41 INFO  : Successfully done setting SDK workspace  
+16:01:41 INFO  : Processing command line option -hwspec E:/Math_work/mb_adc/mb_adc.sdk/adc_rx_wrapper.hdf.
+16:01:41 INFO  : Checking for hwspec changes in the project adc_rx_wrapper_hw_platform_0.
+16:01:42 INFO  : SDK has detected change in the last modified timestamps for source hardware specification file Source:1750770065467,  Project:1750427634101
+16:01:42 INFO  : The hardware specification for project 'adc_rx_wrapper_hw_platform_0' is different from E:/Math_work/mb_adc/mb_adc.sdk/adc_rx_wrapper.hdf.
+16:01:42 INFO  : Copied contents of E:/Math_work/mb_adc/mb_adc.sdk/adc_rx_wrapper.hdf into \adc_rx_wrapper_hw_platform_0\system.hdf.
+16:01:42 INFO  : Synchronizing projects in the workspace with the hardware platform specification changes.
+16:01:43 INFO  : 
+16:01:44 INFO  : Updating hardware inferred compiler options for mbadc.
+16:01:44 INFO  : Clearing existing target manager status.
+16:01:44 WARN  : Given IPC port value is invalid. Using default port 2350
+16:01:44 WARN  : Given XMD timeout value is invalid. Using default value of 50000
+16:01:45 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+16:29:43 ERROR : Unexpected error while parsing XMD response ?: com.google.gson.JsonSyntaxException: com.google.gson.stream.MalformedJsonException: invalid number or unquoted string near 

@@ -1,0 +1,12 @@
+vhdl xil_defaultlib  \
+"../../../bd/adc_rx/ip/adc_rx_microblaze_0_0/sim/adc_rx_microblaze_0_0.vhd" \
+"../../../bd/adc_rx/ip/adc_rx_mdm_1_0/sim/adc_rx_mdm_1_0.vhd" \
+"../../../bd/adc_rx/ip/adc_rx_rst_clk_wiz_1_100M_0/sim/adc_rx_rst_clk_wiz_1_100M_0.vhd" \
+"../../../bd/adc_rx/ip/adc_rx_axi_uartlite_0_0/sim/adc_rx_axi_uartlite_0_0.vhd" \
+"../../../bd/adc_rx/ip/adc_rx_dlmb_v10_0/sim/adc_rx_dlmb_v10_0.vhd" \
+"../../../bd/adc_rx/ip/adc_rx_ilmb_v10_0/sim/adc_rx_ilmb_v10_0.vhd" \
+"../../../bd/adc_rx/ip/adc_rx_dlmb_bram_if_cntlr_0/sim/adc_rx_dlmb_bram_if_cntlr_0.vhd" \
+"../../../bd/adc_rx/ip/adc_rx_ilmb_bram_if_cntlr_0/sim/adc_rx_ilmb_bram_if_cntlr_0.vhd" \
+"../../../bd/adc_rx/ip/adc_rx_axi_bram_ctrl_0_1/sim/adc_rx_axi_bram_ctrl_0_1.vhd" \
+
+nosort

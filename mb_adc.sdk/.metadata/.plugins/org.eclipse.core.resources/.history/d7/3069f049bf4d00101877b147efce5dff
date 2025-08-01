@@ -1,0 +1,47 @@
+#include "xparameters.h" //Библиотека с параметрами IP-блоков
+//#include <xgpio.h> //Библиотека с функциями GPIO
+#include <stdio.h>
+#include "xil_printf.h"
+#include "xuartlite.h"
+#include "sleep.h"
+#include "xil_io.h"
+#include "xstatus.h"
+
+#define BRAM_BASE_ADDR 0xC0000000U
+#define MEM_WORD_SIZE 16384
+#define ADC_READ_COUNT 8
+
+//XGpio gpio; //Создаем "программную" модель GPIO
+
+int main()
+{
+ u32 i = 0; //используем для задержки
+ u32 led = 0; //состояние светодиода
+ XUartLite_Config *Config;
+ int StatusUART = XST_SUCCESS;
+
+ //XUartLite_Stats Uart_lite;
+
+ Config = XUartLite_LookupConfig(XPAR_AXI_UARTLITE_0_DEVICE_ID);
+     if (NULL == Config){
+    	 return XST_FAILURE;
+     }
+ StatusUART =
+ //init_platform();
+
+ //XGpio_Initialize(&gpio, XPAR_GPIO_0_DEVICE_ID);//Находим и инициализируем GPIO
+
+ xil_printf("main\n\r");//Автоматически цепляется Uartlite и выводит сообщение
+
+
+ while(1){ //Бесконечный цикл мигания
+ i++; //увеличиваем счётчик
+ if(i == 1000000){//Если достигнуто значение 1_000_000
+ led = !led;//Инвертируем состояние светодиода
+ XGpio_DiscreteWrite(&gpio, 1, led);//Записываем состояние светодиода в
+GPIO
+ i = 0;//Сбрасываем сётчик
+ }
+ }
+ return 0;
+}

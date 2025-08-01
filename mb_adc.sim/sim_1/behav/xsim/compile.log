@@ -1,0 +1,29 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/Math_work/mb_adc/mb_adc.srcs/sources_1/new/control_mem.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module control_mem
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/Math_work/mb_adc/mb_adc.ip_user_files/bd/adc_rx/ip/adc_rx_clk_wiz_1_0/adc_rx_clk_wiz_1_0_clk_wiz.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module adc_rx_clk_wiz_1_0_clk_wiz
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/Math_work/mb_adc/mb_adc.ip_user_files/bd/adc_rx/ip/adc_rx_clk_wiz_1_0/adc_rx_clk_wiz_1_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module adc_rx_clk_wiz_1_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/Math_work/mb_adc/mb_adc.ip_user_files/bd/adc_rx/ip/adc_rx_lmb_bram_0/sim/adc_rx_lmb_bram_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module adc_rx_lmb_bram_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/Math_work/mb_adc/mb_adc.ip_user_files/bd/adc_rx/ip/adc_rx_xbar_0/sim/adc_rx_xbar_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module adc_rx_xbar_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/Math_work/mb_adc/mb_adc.ip_user_files/bd/adc_rx/ip/adc_rx_xlconstant_0_0/sim/adc_rx_xlconstant_0_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module adc_rx_xlconstant_0_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/Math_work/mb_adc/mb_adc.ip_user_files/bd/adc_rx/ip/adc_rx_blk_mem_gen_1_0/sim/adc_rx_blk_mem_gen_1_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module adc_rx_blk_mem_gen_1_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/Math_work/mb_adc/mb_adc.ip_user_files/bd/adc_rx/ip/adc_rx_xlconstant_1_0/sim/adc_rx_xlconstant_1_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module adc_rx_xlconstant_1_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/Math_work/mb_adc/mb_adc.ip_user_files/bd/adc_rx/ip/adc_rx_control_mem_0_0/sim/adc_rx_control_mem_0_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module adc_rx_control_mem_0_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/Math_work/mb_adc/mb_adc.ip_user_files/bd/adc_rx/sim/adc_rx.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module adc_rx
+INFO: [VRFC 10-311] analyzing module adc_rx_microblaze_0_axi_periph_0
+INFO: [VRFC 10-311] analyzing module m00_couplers_imp_GURO4M
+INFO: [VRFC 10-311] analyzing module m01_couplers_imp_14QPOC7
+INFO: [VRFC 10-311] analyzing module microblaze_0_local_memory_imp_1038IV8
+INFO: [VRFC 10-311] analyzing module s00_couplers_imp_33RTRR
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/Math_work/mb_adc/mb_adc.ip_user_files/bd/adc_rx/ip/adc_rx_auto_pc_0/sim/adc_rx_auto_pc_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module adc_rx_auto_pc_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/Math_work/mb_adc/mb_adc.srcs/sources_1/bd/adc_rx/hdl/adc_rx_wrapper.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module adc_rx_wrapper

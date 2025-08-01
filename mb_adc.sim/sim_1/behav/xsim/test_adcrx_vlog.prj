@@ -1,0 +1,20 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../mb_adc.srcs/sources_1/bd/adc_rx/ipshared/4868" --include "../../../../mb_adc.srcs/sources_1/bd/adc_rx/ipshared/ec67/hdl" \
+"../../../../mb_adc.srcs/sources_1/new/control_mem.v" \
+"../../../../mb_adc.ip_user_files/bd/adc_rx/ip/adc_rx_clk_wiz_1_0/adc_rx_clk_wiz_1_0_clk_wiz.v" \
+"../../../../mb_adc.ip_user_files/bd/adc_rx/ip/adc_rx_clk_wiz_1_0/adc_rx_clk_wiz_1_0.v" \
+"../../../../mb_adc.ip_user_files/bd/adc_rx/ip/adc_rx_lmb_bram_0/sim/adc_rx_lmb_bram_0.v" \
+"../../../../mb_adc.ip_user_files/bd/adc_rx/ip/adc_rx_xbar_0/sim/adc_rx_xbar_0.v" \
+"../../../../mb_adc.ip_user_files/bd/adc_rx/ip/adc_rx_xlconstant_0_0/sim/adc_rx_xlconstant_0_0.v" \
+"../../../../mb_adc.ip_user_files/bd/adc_rx/ip/adc_rx_blk_mem_gen_1_0/sim/adc_rx_blk_mem_gen_1_0.v" \
+"../../../../mb_adc.ip_user_files/bd/adc_rx/ip/adc_rx_xlconstant_1_0/sim/adc_rx_xlconstant_1_0.v" \
+"../../../../mb_adc.ip_user_files/bd/adc_rx/ip/adc_rx_control_mem_0_0/sim/adc_rx_control_mem_0_0.v" \
+"../../../../mb_adc.ip_user_files/bd/adc_rx/sim/adc_rx.v" \
+"../../../../mb_adc.ip_user_files/bd/adc_rx/ip/adc_rx_auto_pc_0/sim/adc_rx_auto_pc_0.v" \
+"../../../../mb_adc.srcs/sources_1/bd/adc_rx/hdl/adc_rx_wrapper.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

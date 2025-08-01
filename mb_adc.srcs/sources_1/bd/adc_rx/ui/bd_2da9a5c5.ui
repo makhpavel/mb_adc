@@ -1,0 +1,59 @@
+{
+   ExpandedHierarchyInLayout: "",
+   guistr: "# # String gsaved with Nlview 6.6.11  2017-06-12 bk=1.3860 VDI=40 GEI=35 GUI=JA:1.6
+#  -string -flagsOSRD
+preplace port Clk_adc_in -pg 1 -y 950 -defaultsOSRD
+preplace port Clk_xtal_in -pg 1 -y 840 -defaultsOSRD
+preplace port Reset_in -pg 1 -y 760 -defaultsOSRD
+preplace port Uart_tx -pg 1 -y 1440 -defaultsOSRD
+preplace port Uart_rx -pg 1 -y 1580 -defaultsOSRD
+preplace port Start -pg 1 -y 1050 -defaultsOSRD
+preplace portBus Adc2_data_bus_in -pg 1 -y 1160 -defaultsOSRD
+preplace portBus Adc1_data_bus_in -pg 1 -y 1140 -defaultsOSRD
+preplace inst control_mem_0 -pg 1 -lvl 3 -y 1120 -defaultsOSRD
+preplace inst xlconstant_0 -pg 1 -lvl 1 -y 390 -defaultsOSRD
+preplace inst xlconstant_1 -pg 1 -lvl 4 -y 1080 -defaultsOSRD
+preplace inst microblaze_0_axi_periph -pg 1 -lvl 5 -y 440 -defaultsOSRD
+preplace inst blk_mem_gen_1 -pg 1 -lvl 5 -y 1100 -defaultsOSRD
+preplace inst mdm_1 -pg 1 -lvl 2 -y 660 -defaultsOSRD
+preplace inst axi_uartlite_0 -pg 1 -lvl 5 -y 1530 -defaultsOSRD
+preplace inst microblaze_0 -pg 1 -lvl 3 -y 320 -defaultsOSRD
+preplace inst rst_clk_wiz_1_100M -pg 1 -lvl 2 -y 810 -defaultsOSRD
+preplace inst axi_bram_ctrl_0 -pg 1 -lvl 5 -y 830 -defaultsOSRD
+preplace inst clk_wiz_1 -pg 1 -lvl 1 -y 840 -defaultsOSRD
+preplace inst microblaze_0_local_memory -pg 1 -lvl 5 -y 210 -defaultsOSRD
+preplace netloc xlconstant_1_dout 1 4 1 1340
+preplace netloc control_mem_0_bram_addr_b_o 1 3 2 1010 1130 1350J
+preplace netloc Reset_in_1 1 0 3 NJ 760 80 910 500
+preplace netloc Clk_adc_in_1 1 0 5 N 950 N 950 480 1210 1030 1150 1380
+preplace netloc axi_bram_ctrl_0_BRAM_PORTA 1 4 2 1400 950 1800
+preplace netloc microblaze_0_Clk 1 1 4 100 900 500 760 N 760 1360
+preplace netloc Start_1 1 0 3 NJ 1050 NJ 1050 470
+preplace netloc Uart_rx_1 1 0 6 NJ 1580 NJ 1580 NJ 1580 NJ 1580 1360 1610 1800
+preplace netloc microblaze_0_axi_periph_M00_AXI 1 4 2 1400 290 1810
+preplace netloc microblaze_0_M_AXI_DP 1 3 2 N 340 1370
+preplace netloc microblaze_0_ilmb_1 1 3 2 1020 200 N
+preplace netloc axi_uartlite_0_tx 1 5 1 1810
+preplace netloc Adc2_data_bus_in_1 1 0 3 NJ 1160 NJ 1160 N
+preplace netloc xlconstant_0_dout 1 1 1 90
+preplace netloc rst_clk_wiz_1_100M_interconnect_aresetn 1 2 3 510J 400 N 400 N
+preplace netloc rst_clk_wiz_1_100M_bus_struct_reset 1 2 3 480 240 NJ 240 NJ
+preplace netloc microblaze_0_axi_periph_M01_AXI 1 4 2 1390 300 1800
+preplace netloc control_mem_0_wem_i 1 3 2 1020 1160 NJ
+preplace netloc Clk_xtal_in_1 1 0 1 N
+preplace netloc rst_clk_wiz_1_100M_peripheral_aresetn 1 2 3 NJ 850 N 850 1370
+preplace netloc rst_clk_wiz_1_100M_mb_reset 1 2 1 490
+preplace netloc clk_wiz_1_locked 1 1 1 N
+preplace netloc Adc1_data_bus_in_1 1 0 3 NJ 1140 NJ 1140 N
+preplace netloc microblaze_0_dlmb_1 1 3 2 1010 180 N
+preplace netloc microblaze_0_debug 1 2 1 470
+preplace netloc mdm_1_debug_sys_rst 1 1 2 110 720 470
+preplace netloc control_mem_0_bram_din_o 1 3 2 N 1140 1330J
+levelinfo -pg 1 -130 -10 300 770 1260 1640 1830 -top -120 -bot 2210
+",
+}
+{
+   da_axi4_cnt: "2",
+   da_board_cnt: "2",
+   da_mb_cnt: "1",
+}

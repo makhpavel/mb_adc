@@ -1,0 +1,58 @@
+#include "xparameters.h" //Библиотека с параметрами IP-блоков
+//#include <xgpio.h> //Библиотека с функциями GPIO
+#include <stdio.h>
+#include "xil_printf.h"
+#include "xuartlite.h"
+#include "xbram.h"
+#include "sleep.h"
+#include "xil_io.h"
+
+
+#define BRAM_BASE_ADDR 0xC0000000U
+#define MEM_WORD_SIZE 16384
+#define ADC_READ_COUNT 8
+
+//XGpio gpio; //Создаем "программную" модель GPIO
+
+int main()
+{
+ u32 i = 0;
+ u32 j = 0;
+ int word_bram = 0;
+ s8 word_adc1, word_adc2;
+
+ XUartLite_Config *Config_uart;
+ XBram_Config *Config_bram;
+
+ //int StatusUART = XST_SUCCESS;
+ //XUartLite_Stats Uart_lite;
+
+ Config_uart = XUartLite_LookupConfig(XPAR_AXI_UARTLITE_0_DEVICE_ID);
+     if (NULL == Config_uart){
+    	 return XST_FAILURE;
+     }
+     else{
+    	 xil_printf("UART Config\n\r");
+     }
+ Config_bram = XBram_LookupConfig(XPAR_AXI_BRAM_CTRL_0_DEVICE_ID);
+     		if (NULL == Config_bram) {
+     			return XST_FAILURE;
+     		}
+
+ xil_printf("main\n\r");
+
+ while(1){
+
+ word_bram = Xil_In32(XPAR_AXI_BRAM_CTRL_0_S_AXI_BASEADDR + i);
+ i = i + 4;
+ j++;
+ word_adc1 = word_bram;
+ word_adc2 = word_bram;
+ if(j == 9){
+	 xil_printf("adc1=%d\n\r", i);
+	 xil_printf("adc2=%d\n\r", i);
+     j = 0;
+ }
+ }
+ return 0;
+}

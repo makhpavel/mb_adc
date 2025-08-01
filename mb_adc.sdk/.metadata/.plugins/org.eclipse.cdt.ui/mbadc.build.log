@@ -1,0 +1,21 @@
+16:29:21 **** Auto Build of configuration Debug for project mbadc ****
+make all 
+Building file: ../src/mbadc_my.c
+Invoking: MicroBlaze gcc compiler
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/mbadc_my.o" -I../../mbadc_bsp/microblaze_0/include -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/mbadc_my.d" -MT"src/mbadc_my.o" -o "src/mbadc_my.o" "../src/mbadc_my.c"
+Finished building: ../src/mbadc_my.c
+ 
+Building target: mbadc.elf
+Invoking: MicroBlaze gcc linker
+mb-gcc -Wl,-T -Wl,../src/lscript.ld -L../../mbadc_bsp/microblaze_0/lib -mlittle-endian -mcpu=v10.0 -mxl-soft-mul -Wl,--no-relax -Wl,--gc-sections -o "mbadc.elf"  ./src/mbadc_my.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+Finished building target: mbadc.elf
+ 
+Invoking: MicroBlaze Print Size
+mb-size mbadc.elf  |tee "mbadc.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+   5920	    272	   3104	   9296	   2450	mbadc.elf
+Finished building: mbadc.elf.size
+ 
+
+16:29:22 Build Finished (took 370ms)
+

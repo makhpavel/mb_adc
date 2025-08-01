@@ -1,0 +1,459 @@
+
+*** Running vivado
+    with args -log adc_rx_wrapper.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source adc_rx_wrapper.tcl
+
+
+****** Vivado v2017.4.1 (64-bit)
+  **** SW Build 2117270 on Tue Jan 30 15:32:00 MST 2018
+  **** IP Build 2095745 on Tue Jan 30 17:13:15 MST 2018
+    ** Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+
+source adc_rx_wrapper.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/Vivado/2017.4/data/ip'.
+add_files: Time (s): cpu = 00:00:03 ; elapsed = 00:00:05 . Memory (MB): peak = 349.305 ; gain = 54.168
+Command: synth_design -top adc_rx_wrapper -part xc7z020clg400-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: Launching helper process for spawning children vivado processes
+INFO: Helper process launched with PID 16024 
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 460.977 ; gain = 104.738
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'adc_rx_wrapper' [E:/Math_work/mb_adc/mb_adc.srcs/sources_1/bd/adc_rx/hdl/adc_rx_wrapper.v:12]
+INFO: [Synth 8-638] synthesizing module 'adc_rx' [E:/Math_work/mb_adc/mb_adc.srcs/sources_1/bd/adc_rx/synth/adc_rx.v:13]
+INFO: [Synth 8-638] synthesizing module 'adc_rx_axi_bram_ctrl_0_1' [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/realtime/adc_rx_axi_bram_ctrl_0_1_stub.v:6]
+INFO: [Synth 8-256] done synthesizing module 'adc_rx_axi_bram_ctrl_0_1' (1#1) [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/realtime/adc_rx_axi_bram_ctrl_0_1_stub.v:6]
+INFO: [Synth 8-638] synthesizing module 'adc_rx_axi_uartlite_0_0' [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/realtime/adc_rx_axi_uartlite_0_0_stub.v:6]
+INFO: [Synth 8-256] done synthesizing module 'adc_rx_axi_uartlite_0_0' (2#1) [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/realtime/adc_rx_axi_uartlite_0_0_stub.v:6]
+WARNING: [Synth 8-350] instance 'axi_uartlite_0' of module 'adc_rx_axi_uartlite_0_0' requires 22 connections, but only 21 given [E:/Math_work/mb_adc/mb_adc.srcs/sources_1/bd/adc_rx/synth/adc_rx.v:205]
+INFO: [Synth 8-638] synthesizing module 'adc_rx_blk_mem_gen_1_0' [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/realtime/adc_rx_blk_mem_gen_1_0_stub.v:6]
+INFO: [Synth 8-256] done synthesizing module 'adc_rx_blk_mem_gen_1_0' (3#1) [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/realtime/adc_rx_blk_mem_gen_1_0_stub.v:6]
+WARNING: [Synth 8-350] instance 'blk_mem_gen_1' of module 'adc_rx_blk_mem_gen_1_0' requires 16 connections, but only 13 given [E:/Math_work/mb_adc/mb_adc.srcs/sources_1/bd/adc_rx/synth/adc_rx.v:227]
+INFO: [Synth 8-638] synthesizing module 'adc_rx_clk_wiz_1_0' [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/realtime/adc_rx_clk_wiz_1_0_stub.v:5]
+INFO: [Synth 8-256] done synthesizing module 'adc_rx_clk_wiz_1_0' (4#1) [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/realtime/adc_rx_clk_wiz_1_0_stub.v:5]
+INFO: [Synth 8-638] synthesizing module 'adc_rx_control_mem_0_0' [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/realtime/adc_rx_control_mem_0_0_stub.v:6]
+INFO: [Synth 8-256] done synthesizing module 'adc_rx_control_mem_0_0' (5#1) [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/realtime/adc_rx_control_mem_0_0_stub.v:6]
+INFO: [Synth 8-638] synthesizing module 'adc_rx_mdm_1_0' [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/realtime/adc_rx_mdm_1_0_stub.v:6]
+INFO: [Synth 8-256] done synthesizing module 'adc_rx_mdm_1_0' (6#1) [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/realtime/adc_rx_mdm_1_0_stub.v:6]
+INFO: [Synth 8-638] synthesizing module 'adc_rx_microblaze_0_0' [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/realtime/adc_rx_microblaze_0_0_stub.v:6]
+INFO: [Synth 8-256] done synthesizing module 'adc_rx_microblaze_0_0' (7#1) [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/realtime/adc_rx_microblaze_0_0_stub.v:6]
+WARNING: [Synth 8-350] instance 'microblaze_0' of module 'adc_rx_microblaze_0_0' requires 52 connections, but only 51 given [E:/Math_work/mb_adc/mb_adc.srcs/sources_1/bd/adc_rx/synth/adc_rx.v:267]
+INFO: [Synth 8-638] synthesizing module 'adc_rx_microblaze_0_axi_periph_0' [E:/Math_work/mb_adc/mb_adc.srcs/sources_1/bd/adc_rx/synth/adc_rx.v:433]
+INFO: [Synth 8-638] synthesizing module 'm00_couplers_imp_GURO4M' [E:/Math_work/mb_adc/mb_adc.srcs/sources_1/bd/adc_rx/synth/adc_rx.v:971]
+INFO: [Synth 8-638] synthesizing module 'adc_rx_auto_pc_0' [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/realtime/adc_rx_auto_pc_0_stub.v:6]
+INFO: [Synth 8-256] done synthesizing module 'adc_rx_auto_pc_0' (8#1) [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/realtime/adc_rx_auto_pc_0_stub.v:6]
+WARNING: [Synth 8-350] instance 'auto_pc' of module 'adc_rx_auto_pc_0' requires 56 connections, but only 52 given [E:/Math_work/mb_adc/mb_adc.srcs/sources_1/bd/adc_rx/synth/adc_rx.v:1186]
+INFO: [Synth 8-256] done synthesizing module 'm00_couplers_imp_GURO4M' (9#1) [E:/Math_work/mb_adc/mb_adc.srcs/sources_1/bd/adc_rx/synth/adc_rx.v:971]
+INFO: [Synth 8-638] synthesizing module 'm01_couplers_imp_14QPOC7' [E:/Math_work/mb_adc/mb_adc.srcs/sources_1/bd/adc_rx/synth/adc_rx.v:1241]
+INFO: [Synth 8-256] done synthesizing module 'm01_couplers_imp_14QPOC7' (10#1) [E:/Math_work/mb_adc/mb_adc.srcs/sources_1/bd/adc_rx/synth/adc_rx.v:1241]
+INFO: [Synth 8-638] synthesizing module 's00_couplers_imp_33RTRR' [E:/Math_work/mb_adc/mb_adc.srcs/sources_1/bd/adc_rx/synth/adc_rx.v:1607]
+INFO: [Synth 8-256] done synthesizing module 's00_couplers_imp_33RTRR' (11#1) [E:/Math_work/mb_adc/mb_adc.srcs/sources_1/bd/adc_rx/synth/adc_rx.v:1607]
+INFO: [Synth 8-638] synthesizing module 'adc_rx_xbar_0' [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/realtime/adc_rx_xbar_0_stub.v:6]
+INFO: [Synth 8-256] done synthesizing module 'adc_rx_xbar_0' (12#1) [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/realtime/adc_rx_xbar_0_stub.v:6]
+WARNING: [Synth 8-689] width (3) of port connection 'm_axi_arprot' does not match port width (6) of module 'adc_rx_xbar_0' [E:/Math_work/mb_adc/mb_adc.srcs/sources_1/bd/adc_rx/synth/adc_rx.v:932]
+WARNING: [Synth 8-689] width (3) of port connection 'm_axi_awprot' does not match port width (6) of module 'adc_rx_xbar_0' [E:/Math_work/mb_adc/mb_adc.srcs/sources_1/bd/adc_rx/synth/adc_rx.v:936]
+INFO: [Synth 8-256] done synthesizing module 'adc_rx_microblaze_0_axi_periph_0' (13#1) [E:/Math_work/mb_adc/mb_adc.srcs/sources_1/bd/adc_rx/synth/adc_rx.v:433]
+INFO: [Synth 8-638] synthesizing module 'microblaze_0_local_memory_imp_1038IV8' [E:/Math_work/mb_adc/mb_adc.srcs/sources_1/bd/adc_rx/synth/adc_rx.v:1373]
+INFO: [Synth 8-638] synthesizing module 'adc_rx_dlmb_bram_if_cntlr_0' [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/realtime/adc_rx_dlmb_bram_if_cntlr_0_stub.v:6]
+INFO: [Synth 8-256] done synthesizing module 'adc_rx_dlmb_bram_if_cntlr_0' (14#1) [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/realtime/adc_rx_dlmb_bram_if_cntlr_0_stub.v:6]
+INFO: [Synth 8-638] synthesizing module 'adc_rx_dlmb_v10_0' [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/realtime/adc_rx_dlmb_v10_0_stub.v:6]
+INFO: [Synth 8-256] done synthesizing module 'adc_rx_dlmb_v10_0' (15#1) [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/realtime/adc_rx_dlmb_v10_0_stub.v:6]
+WARNING: [Synth 8-350] instance 'dlmb_v10' of module 'adc_rx_dlmb_v10_0' requires 25 connections, but only 24 given [E:/Math_work/mb_adc/mb_adc.srcs/sources_1/bd/adc_rx/synth/adc_rx.v:1519]
+INFO: [Synth 8-638] synthesizing module 'adc_rx_ilmb_bram_if_cntlr_0' [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/realtime/adc_rx_ilmb_bram_if_cntlr_0_stub.v:6]
+INFO: [Synth 8-256] done synthesizing module 'adc_rx_ilmb_bram_if_cntlr_0' (16#1) [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/realtime/adc_rx_ilmb_bram_if_cntlr_0_stub.v:6]
+INFO: [Synth 8-638] synthesizing module 'adc_rx_ilmb_v10_0' [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/realtime/adc_rx_ilmb_v10_0_stub.v:6]
+INFO: [Synth 8-256] done synthesizing module 'adc_rx_ilmb_v10_0' (17#1) [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/realtime/adc_rx_ilmb_v10_0_stub.v:6]
+WARNING: [Synth 8-350] instance 'ilmb_v10' of module 'adc_rx_ilmb_v10_0' requires 25 connections, but only 24 given [E:/Math_work/mb_adc/mb_adc.srcs/sources_1/bd/adc_rx/synth/adc_rx.v:1565]
+INFO: [Synth 8-638] synthesizing module 'adc_rx_lmb_bram_0' [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/realtime/adc_rx_lmb_bram_0_stub.v:6]
+INFO: [Synth 8-256] done synthesizing module 'adc_rx_lmb_bram_0' (18#1) [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/realtime/adc_rx_lmb_bram_0_stub.v:6]
+WARNING: [Synth 8-350] instance 'lmb_bram' of module 'adc_rx_lmb_bram_0' requires 16 connections, but only 14 given [E:/Math_work/mb_adc/mb_adc.srcs/sources_1/bd/adc_rx/synth/adc_rx.v:1590]
+INFO: [Synth 8-256] done synthesizing module 'microblaze_0_local_memory_imp_1038IV8' (19#1) [E:/Math_work/mb_adc/mb_adc.srcs/sources_1/bd/adc_rx/synth/adc_rx.v:1373]
+INFO: [Synth 8-638] synthesizing module 'adc_rx_rst_clk_wiz_1_100M_0' [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/realtime/adc_rx_rst_clk_wiz_1_100M_0_stub.v:6]
+INFO: [Synth 8-256] done synthesizing module 'adc_rx_rst_clk_wiz_1_100M_0' (20#1) [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/realtime/adc_rx_rst_clk_wiz_1_100M_0_stub.v:6]
+WARNING: [Synth 8-350] instance 'rst_clk_wiz_1_100M' of module 'adc_rx_rst_clk_wiz_1_100M_0' requires 10 connections, but only 9 given [E:/Math_work/mb_adc/mb_adc.srcs/sources_1/bd/adc_rx/synth/adc_rx.v:417]
+INFO: [Synth 8-638] synthesizing module 'adc_rx_xlconstant_0_0' [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/realtime/adc_rx_xlconstant_0_0_stub.v:6]
+INFO: [Synth 8-256] done synthesizing module 'adc_rx_xlconstant_0_0' (21#1) [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/realtime/adc_rx_xlconstant_0_0_stub.v:6]
+INFO: [Synth 8-638] synthesizing module 'adc_rx_xlconstant_1_0' [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/realtime/adc_rx_xlconstant_1_0_stub.v:6]
+INFO: [Synth 8-256] done synthesizing module 'adc_rx_xlconstant_1_0' (22#1) [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/realtime/adc_rx_xlconstant_1_0_stub.v:6]
+INFO: [Synth 8-256] done synthesizing module 'adc_rx' (23#1) [E:/Math_work/mb_adc/mb_adc.srcs/sources_1/bd/adc_rx/synth/adc_rx.v:13]
+INFO: [Synth 8-256] done synthesizing module 'adc_rx_wrapper' (24#1) [E:/Math_work/mb_adc/mb_adc.srcs/sources_1/bd/adc_rx/hdl/adc_rx_wrapper.v:12]
+WARNING: [Synth 8-3331] design s00_couplers_imp_33RTRR has unconnected port M_ACLK
+WARNING: [Synth 8-3331] design s00_couplers_imp_33RTRR has unconnected port M_ARESETN
+WARNING: [Synth 8-3331] design s00_couplers_imp_33RTRR has unconnected port S_ACLK
+WARNING: [Synth 8-3331] design s00_couplers_imp_33RTRR has unconnected port S_ARESETN
+WARNING: [Synth 8-3331] design m01_couplers_imp_14QPOC7 has unconnected port M_ACLK
+WARNING: [Synth 8-3331] design m01_couplers_imp_14QPOC7 has unconnected port M_ARESETN
+WARNING: [Synth 8-3331] design m01_couplers_imp_14QPOC7 has unconnected port S_ACLK
+WARNING: [Synth 8-3331] design m01_couplers_imp_14QPOC7 has unconnected port S_ARESETN
+WARNING: [Synth 8-3331] design m00_couplers_imp_GURO4M has unconnected port M_ACLK
+WARNING: [Synth 8-3331] design m00_couplers_imp_GURO4M has unconnected port M_ARESETN
+WARNING: [Synth 8-3331] design m00_couplers_imp_GURO4M has unconnected port S_AXI_araddr[31]
+WARNING: [Synth 8-3331] design m00_couplers_imp_GURO4M has unconnected port S_AXI_araddr[30]
+WARNING: [Synth 8-3331] design m00_couplers_imp_GURO4M has unconnected port S_AXI_araddr[29]
+WARNING: [Synth 8-3331] design m00_couplers_imp_GURO4M has unconnected port S_AXI_araddr[28]
+WARNING: [Synth 8-3331] design m00_couplers_imp_GURO4M has unconnected port S_AXI_araddr[27]
+WARNING: [Synth 8-3331] design m00_couplers_imp_GURO4M has unconnected port S_AXI_araddr[26]
+WARNING: [Synth 8-3331] design m00_couplers_imp_GURO4M has unconnected port S_AXI_araddr[25]
+WARNING: [Synth 8-3331] design m00_couplers_imp_GURO4M has unconnected port S_AXI_araddr[24]
+WARNING: [Synth 8-3331] design m00_couplers_imp_GURO4M has unconnected port S_AXI_araddr[23]
+WARNING: [Synth 8-3331] design m00_couplers_imp_GURO4M has unconnected port S_AXI_araddr[22]
+WARNING: [Synth 8-3331] design m00_couplers_imp_GURO4M has unconnected port S_AXI_araddr[21]
+WARNING: [Synth 8-3331] design m00_couplers_imp_GURO4M has unconnected port S_AXI_araddr[20]
+WARNING: [Synth 8-3331] design m00_couplers_imp_GURO4M has unconnected port S_AXI_araddr[19]
+WARNING: [Synth 8-3331] design m00_couplers_imp_GURO4M has unconnected port S_AXI_araddr[18]
+WARNING: [Synth 8-3331] design m00_couplers_imp_GURO4M has unconnected port S_AXI_araddr[17]
+WARNING: [Synth 8-3331] design m00_couplers_imp_GURO4M has unconnected port S_AXI_araddr[16]
+WARNING: [Synth 8-3331] design m00_couplers_imp_GURO4M has unconnected port S_AXI_awaddr[31]
+WARNING: [Synth 8-3331] design m00_couplers_imp_GURO4M has unconnected port S_AXI_awaddr[30]
+WARNING: [Synth 8-3331] design m00_couplers_imp_GURO4M has unconnected port S_AXI_awaddr[29]
+WARNING: [Synth 8-3331] design m00_couplers_imp_GURO4M has unconnected port S_AXI_awaddr[28]
+WARNING: [Synth 8-3331] design m00_couplers_imp_GURO4M has unconnected port S_AXI_awaddr[27]
+WARNING: [Synth 8-3331] design m00_couplers_imp_GURO4M has unconnected port S_AXI_awaddr[26]
+WARNING: [Synth 8-3331] design m00_couplers_imp_GURO4M has unconnected port S_AXI_awaddr[25]
+WARNING: [Synth 8-3331] design m00_couplers_imp_GURO4M has unconnected port S_AXI_awaddr[24]
+WARNING: [Synth 8-3331] design m00_couplers_imp_GURO4M has unconnected port S_AXI_awaddr[23]
+WARNING: [Synth 8-3331] design m00_couplers_imp_GURO4M has unconnected port S_AXI_awaddr[22]
+WARNING: [Synth 8-3331] design m00_couplers_imp_GURO4M has unconnected port S_AXI_awaddr[21]
+WARNING: [Synth 8-3331] design m00_couplers_imp_GURO4M has unconnected port S_AXI_awaddr[20]
+WARNING: [Synth 8-3331] design m00_couplers_imp_GURO4M has unconnected port S_AXI_awaddr[19]
+WARNING: [Synth 8-3331] design m00_couplers_imp_GURO4M has unconnected port S_AXI_awaddr[18]
+WARNING: [Synth 8-3331] design m00_couplers_imp_GURO4M has unconnected port S_AXI_awaddr[17]
+WARNING: [Synth 8-3331] design m00_couplers_imp_GURO4M has unconnected port S_AXI_awaddr[16]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 506.754 ; gain = 150.516
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 506.754 ; gain = 150.516
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xc7z020clg400-1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/dcp17/adc_rx_microblaze_0_0_in_context.xdc] for cell 'adc_rx_i/microblaze_0'
+Finished Parsing XDC File [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/dcp17/adc_rx_microblaze_0_0_in_context.xdc] for cell 'adc_rx_i/microblaze_0'
+Parsing XDC File [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/dcp18/adc_rx_mdm_1_0_in_context.xdc] for cell 'adc_rx_i/mdm_1'
+Finished Parsing XDC File [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/dcp18/adc_rx_mdm_1_0_in_context.xdc] for cell 'adc_rx_i/mdm_1'
+Parsing XDC File [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/dcp19/adc_rx_clk_wiz_1_0_in_context.xdc] for cell 'adc_rx_i/clk_wiz_1'
+Finished Parsing XDC File [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/dcp19/adc_rx_clk_wiz_1_0_in_context.xdc] for cell 'adc_rx_i/clk_wiz_1'
+Parsing XDC File [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/dcp20/adc_rx_rst_clk_wiz_1_100M_0_in_context.xdc] for cell 'adc_rx_i/rst_clk_wiz_1_100M'
+Finished Parsing XDC File [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/dcp20/adc_rx_rst_clk_wiz_1_100M_0_in_context.xdc] for cell 'adc_rx_i/rst_clk_wiz_1_100M'
+Parsing XDC File [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/dcp21/adc_rx_axi_uartlite_0_0_in_context.xdc] for cell 'adc_rx_i/axi_uartlite_0'
+Finished Parsing XDC File [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/dcp21/adc_rx_axi_uartlite_0_0_in_context.xdc] for cell 'adc_rx_i/axi_uartlite_0'
+Parsing XDC File [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/dcp22/adc_rx_dlmb_v10_0_in_context.xdc] for cell 'adc_rx_i/microblaze_0_local_memory/dlmb_v10'
+Finished Parsing XDC File [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/dcp22/adc_rx_dlmb_v10_0_in_context.xdc] for cell 'adc_rx_i/microblaze_0_local_memory/dlmb_v10'
+Parsing XDC File [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/dcp23/adc_rx_dlmb_v10_0_in_context.xdc] for cell 'adc_rx_i/microblaze_0_local_memory/ilmb_v10'
+Finished Parsing XDC File [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/dcp23/adc_rx_dlmb_v10_0_in_context.xdc] for cell 'adc_rx_i/microblaze_0_local_memory/ilmb_v10'
+Parsing XDC File [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/dcp24/adc_rx_dlmb_bram_if_cntlr_0_in_context.xdc] for cell 'adc_rx_i/microblaze_0_local_memory/dlmb_bram_if_cntlr'
+Finished Parsing XDC File [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/dcp24/adc_rx_dlmb_bram_if_cntlr_0_in_context.xdc] for cell 'adc_rx_i/microblaze_0_local_memory/dlmb_bram_if_cntlr'
+Parsing XDC File [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/dcp25/adc_rx_ilmb_bram_if_cntlr_0_in_context.xdc] for cell 'adc_rx_i/microblaze_0_local_memory/ilmb_bram_if_cntlr'
+Finished Parsing XDC File [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/dcp25/adc_rx_ilmb_bram_if_cntlr_0_in_context.xdc] for cell 'adc_rx_i/microblaze_0_local_memory/ilmb_bram_if_cntlr'
+Parsing XDC File [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/dcp26/adc_rx_lmb_bram_0_in_context.xdc] for cell 'adc_rx_i/microblaze_0_local_memory/lmb_bram'
+Finished Parsing XDC File [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/dcp26/adc_rx_lmb_bram_0_in_context.xdc] for cell 'adc_rx_i/microblaze_0_local_memory/lmb_bram'
+Parsing XDC File [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/dcp27/adc_rx_xbar_0_in_context.xdc] for cell 'adc_rx_i/microblaze_0_axi_periph/xbar'
+Finished Parsing XDC File [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/dcp27/adc_rx_xbar_0_in_context.xdc] for cell 'adc_rx_i/microblaze_0_axi_periph/xbar'
+Parsing XDC File [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/dcp28/adc_rx_xlconstant_0_0_in_context.xdc] for cell 'adc_rx_i/xlconstant_0'
+Finished Parsing XDC File [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/dcp28/adc_rx_xlconstant_0_0_in_context.xdc] for cell 'adc_rx_i/xlconstant_0'
+Parsing XDC File [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/dcp29/adc_rx_blk_mem_gen_1_0_in_context.xdc] for cell 'adc_rx_i/blk_mem_gen_1'
+Finished Parsing XDC File [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/dcp29/adc_rx_blk_mem_gen_1_0_in_context.xdc] for cell 'adc_rx_i/blk_mem_gen_1'
+Parsing XDC File [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/dcp30/adc_rx_axi_bram_ctrl_0_1_in_context.xdc] for cell 'adc_rx_i/axi_bram_ctrl_0'
+Finished Parsing XDC File [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/dcp30/adc_rx_axi_bram_ctrl_0_1_in_context.xdc] for cell 'adc_rx_i/axi_bram_ctrl_0'
+Parsing XDC File [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/dcp31/adc_rx_xlconstant_0_0_in_context.xdc] for cell 'adc_rx_i/xlconstant_1'
+Finished Parsing XDC File [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/dcp31/adc_rx_xlconstant_0_0_in_context.xdc] for cell 'adc_rx_i/xlconstant_1'
+Parsing XDC File [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/dcp32/adc_rx_control_mem_0_0_in_context.xdc] for cell 'adc_rx_i/control_mem_0'
+Finished Parsing XDC File [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/dcp32/adc_rx_control_mem_0_0_in_context.xdc] for cell 'adc_rx_i/control_mem_0'
+Parsing XDC File [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/dcp33/adc_rx_auto_pc_0_in_context.xdc] for cell 'adc_rx_i/microblaze_0_axi_periph/m00_couplers/auto_pc'
+Finished Parsing XDC File [E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/dcp33/adc_rx_auto_pc_0_in_context.xdc] for cell 'adc_rx_i/microblaze_0_axi_periph/m00_couplers/auto_pc'
+Parsing XDC File [E:/Math_work/mb_adc/mb_adc.srcs/constrs_1/new/pavel.xdc]
+Finished Parsing XDC File [E:/Math_work/mb_adc/mb_adc.srcs/constrs_1/new/pavel.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [E:/Math_work/mb_adc/mb_adc.srcs/constrs_1/new/pavel.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/adc_rx_wrapper_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/adc_rx_wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [E:/Math_work/mb_adc/mb_adc.runs/synth_1/dont_touch.xdc]
+Finished Parsing XDC File [E:/Math_work/mb_adc/mb_adc.runs/synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 830.031 ; gain = 0.000
+WARNING: [Timing 38-316] Clock period '20.000' specified during out-of-context synthesis of instance 'adc_rx_i/blk_mem_gen_1' at clock pin 'clka' is different from the actual clock period '10.000', this can lead to different synthesis results.
+WARNING: [Timing 38-316] Clock period '20.000' specified during out-of-context synthesis of instance 'adc_rx_i/microblaze_0_local_memory/lmb_bram' at clock pin 'clka' is different from the actual clock period '10.000', this can lead to different synthesis results.
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 830.031 ; gain = 473.793
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 830.031 ; gain = 473.793
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property IO_BUFFER_TYPE = NONE for Clk_xtal_in. (constraint file  E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/dcp19/adc_rx_clk_wiz_1_0_in_context.xdc, line 3).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for Clk_xtal_in. (constraint file  E:/Math_work/mb_adc/mb_adc.runs/synth_1/.Xil/Vivado-21160-arm-14/dcp19/adc_rx_clk_wiz_1_0_in_context.xdc, line 4).
+Applied set_property DONT_TOUCH = true for adc_rx_i. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for adc_rx_i/axi_bram_ctrl_0. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for adc_rx_i/axi_uartlite_0. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for adc_rx_i/blk_mem_gen_1. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for adc_rx_i/clk_wiz_1. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for adc_rx_i/control_mem_0. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for adc_rx_i/mdm_1. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for adc_rx_i/microblaze_0. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for adc_rx_i/microblaze_0_axi_periph. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for adc_rx_i/microblaze_0_axi_periph/m00_couplers/auto_pc. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for adc_rx_i/microblaze_0_axi_periph/xbar. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for adc_rx_i/microblaze_0_local_memory/dlmb_bram_if_cntlr. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for adc_rx_i/microblaze_0_local_memory/dlmb_v10. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for adc_rx_i/microblaze_0_local_memory/ilmb_bram_if_cntlr. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for adc_rx_i/microblaze_0_local_memory/ilmb_v10. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for adc_rx_i/microblaze_0_local_memory/lmb_bram. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for adc_rx_i/rst_clk_wiz_1_100M. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for adc_rx_i/xlconstant_0. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for adc_rx_i/xlconstant_1. (constraint file  auto generated constraint, line ).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 830.031 ; gain = 473.793
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 830.031 ; gain = 473.793
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Hierarchical Component Statistics 
+---------------------------------------------------------------------------------
+Hierarchical RTL Component report 
+---------------------------------------------------------------------------------
+Finished RTL Hierarchical Component Statistics
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-3331] design adc_rx_microblaze_0_axi_periph_0 has unconnected port M00_ACLK
+WARNING: [Synth 8-3331] design adc_rx_microblaze_0_axi_periph_0 has unconnected port M00_ARESETN
+WARNING: [Synth 8-3331] design adc_rx_microblaze_0_axi_periph_0 has unconnected port M01_ACLK
+WARNING: [Synth 8-3331] design adc_rx_microblaze_0_axi_periph_0 has unconnected port M01_ARESETN
+WARNING: [Synth 8-3331] design adc_rx_microblaze_0_axi_periph_0 has unconnected port S00_ACLK
+WARNING: [Synth 8-3331] design adc_rx_microblaze_0_axi_periph_0 has unconnected port S00_ARESETN
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 830.031 ; gain = 473.793
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5578] Moved timing constraint from pin 'adc_rx_i/mdm_1/Dbg_Clk_0' to pin 'adc_rx_i/mdm_1/bbstub_Dbg_Clk_0/O'
+INFO: [Synth 8-5578] Moved timing constraint from pin 'adc_rx_i/mdm_1/Dbg_Update_0' to pin 'adc_rx_i/mdm_1/bbstub_Dbg_Update_0/O'
+INFO: [Synth 8-5578] Moved timing constraint from pin 'adc_rx_i/clk_wiz_1/clk_out1' to pin 'adc_rx_i/clk_wiz_1/bbstub_clk_out1/O'
+INFO: [Synth 8-5578] Moved timing constraint from pin 'adc_rx_i/microblaze_0_local_memory/dlmb_bram_if_cntlr/BRAM_Clk_A' to pin 'adc_rx_i/microblaze_0_local_memory/dlmb_bram_if_cntlr/bbstub_BRAM_Clk_A/O'
+INFO: [Synth 8-5578] Moved timing constraint from pin 'adc_rx_i/microblaze_0_local_memory/ilmb_bram_if_cntlr/BRAM_Clk_A' to pin 'adc_rx_i/microblaze_0_local_memory/ilmb_bram_if_cntlr/bbstub_BRAM_Clk_A/O'
+INFO: [Synth 8-5578] Moved timing constraint from pin 'adc_rx_i/axi_bram_ctrl_0/bram_clk_a' to pin 'adc_rx_i/axi_bram_ctrl_0/bbstub_bram_clk_a/O'
+INFO: [Synth 8-5819] Moved 6 constraints on hierarchical pins to their respective driving/loading pins
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 859.289 ; gain = 503.051
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 859.477 ; gain = 503.238
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 870.074 ; gain = 513.836
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 870.074 ; gain = 513.836
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 870.074 ; gain = 513.836
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 870.074 ; gain = 513.836
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 870.074 ; gain = 513.836
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 870.074 ; gain = 513.836
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 870.074 ; gain = 513.836
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+----------------------------+----------+
+|      |BlackBox name               |Instances |
++------+----------------------------+----------+
+|1     |adc_rx_xbar_0               |         1|
+|2     |adc_rx_auto_pc_0            |         1|
+|3     |adc_rx_axi_bram_ctrl_0_1    |         1|
+|4     |adc_rx_axi_uartlite_0_0     |         1|
+|5     |adc_rx_blk_mem_gen_1_0      |         1|
+|6     |adc_rx_clk_wiz_1_0          |         1|
+|7     |adc_rx_control_mem_0_0      |         1|
+|8     |adc_rx_mdm_1_0              |         1|
+|9     |adc_rx_microblaze_0_0       |         1|
+|10    |adc_rx_rst_clk_wiz_1_100M_0 |         1|
+|11    |adc_rx_xlconstant_0_0       |         1|
+|12    |adc_rx_xlconstant_1_0       |         1|
+|13    |adc_rx_dlmb_bram_if_cntlr_0 |         1|
+|14    |adc_rx_dlmb_v10_0           |         1|
+|15    |adc_rx_ilmb_bram_if_cntlr_0 |         1|
+|16    |adc_rx_ilmb_v10_0           |         1|
+|17    |adc_rx_lmb_bram_0           |         1|
++------+----------------------------+----------+
+
+Report Cell Usage: 
++------+----------------------------+------+
+|      |Cell                        |Count |
++------+----------------------------+------+
+|1     |adc_rx_auto_pc_0            |     1|
+|2     |adc_rx_axi_bram_ctrl_0_1    |     1|
+|3     |adc_rx_axi_uartlite_0_0     |     1|
+|4     |adc_rx_blk_mem_gen_1_0      |     1|
+|5     |adc_rx_clk_wiz_1_0          |     1|
+|6     |adc_rx_control_mem_0_0      |     1|
+|7     |adc_rx_dlmb_bram_if_cntlr_0 |     1|
+|8     |adc_rx_dlmb_v10_0           |     1|
+|9     |adc_rx_ilmb_bram_if_cntlr_0 |     1|
+|10    |adc_rx_ilmb_v10_0           |     1|
+|11    |adc_rx_lmb_bram_0           |     1|
+|12    |adc_rx_mdm_1_0              |     1|
+|13    |adc_rx_microblaze_0_0       |     1|
+|14    |adc_rx_rst_clk_wiz_1_100M_0 |     1|
+|15    |adc_rx_xbar_0               |     1|
+|16    |adc_rx_xlconstant_0_0       |     1|
+|17    |adc_rx_xlconstant_1_0       |     1|
+|18    |IBUF                        |    20|
+|19    |OBUF                        |     1|
++------+----------------------------+------+
+
+Report Instance Areas: 
++------+------------------------------+--------------------------------------+------+
+|      |Instance                      |Module                                |Cells |
++------+------------------------------+--------------------------------------+------+
+|1     |top                           |                                      |  1471|
+|2     |  adc_rx_i                    |adc_rx                                |  1450|
+|3     |    microblaze_0_axi_periph   |adc_rx_microblaze_0_axi_periph_0      |   436|
+|4     |      m00_couplers            |m00_couplers_imp_GURO4M               |   173|
+|5     |    microblaze_0_local_memory |microblaze_0_local_memory_imp_1038IV8 |   496|
++------+------------------------------+--------------------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 870.074 ; gain = 513.836
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 6 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:12 ; elapsed = 00:00:17 . Memory (MB): peak = 870.074 ; gain = 190.559
+Synthesis Optimization Complete : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 870.074 ; gain = 513.836
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-17] Analyzing 20 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 1 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Common 17-83] Releasing license: Synthesis
+70 Infos, 60 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:24 ; elapsed = 00:00:27 . Memory (MB): peak = 881.539 ; gain = 532.234
+INFO: [Common 17-1381] The checkpoint 'E:/Math_work/mb_adc/mb_adc.runs/synth_1/adc_rx_wrapper.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file adc_rx_wrapper_utilization_synth.rpt -pb adc_rx_wrapper_utilization_synth.pb
+report_utilization: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.022 . Memory (MB): peak = 881.902 ; gain = 0.000
+INFO: [Common 17-206] Exiting Vivado at Tue Jun 24 15:48:50 2025...

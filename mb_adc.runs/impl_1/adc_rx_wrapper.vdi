@@ -1,0 +1,72 @@
+#-----------------------------------------------------------
+# Vivado v2017.4.1 (64-bit)
+# SW Build 2117270 on Tue Jan 30 15:32:00 MST 2018
+# IP Build 2095745 on Tue Jan 30 17:13:15 MST 2018
+# Start of session at: Tue Jun 24 16:31:22 2025
+# Process ID: 11428
+# Current directory: E:/Math_work/mb_adc/mb_adc.runs/impl_1
+# Command line: vivado.exe -log adc_rx_wrapper.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source adc_rx_wrapper.tcl -notrace
+# Log file: E:/Math_work/mb_adc/mb_adc.runs/impl_1/adc_rx_wrapper.vdi
+# Journal file: E:/Math_work/mb_adc/mb_adc.runs/impl_1\vivado.jou
+#-----------------------------------------------------------
+source adc_rx_wrapper.tcl -notrace
+Command: open_checkpoint adc_rx_wrapper_routed.dcp
+
+Starting open_checkpoint Task
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.019 . Memory (MB): peak = 238.398 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 292 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2017.4.1
+INFO: [Device 21-403] Loading part xc7z020clg400-1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Parsing XDC File [E:/Math_work/mb_adc/mb_adc.runs/impl_1/.Xil/Vivado-11428-arm-14/dcp1/adc_rx_wrapper_board.xdc]
+Finished Parsing XDC File [E:/Math_work/mb_adc/mb_adc.runs/impl_1/.Xil/Vivado-11428-arm-14/dcp1/adc_rx_wrapper_board.xdc]
+Parsing XDC File [E:/Math_work/mb_adc/mb_adc.runs/impl_1/.Xil/Vivado-11428-arm-14/dcp1/adc_rx_wrapper_early.xdc]
+INFO: [Timing 38-35] Done setting XDC timing constraints. [E:/Math_work/mb_adc/mb_adc.srcs/sources_1/bd/adc_rx/ip/adc_rx_mdm_1_0/adc_rx_mdm_1_0.xdc:50]
+get_clocks: Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 1238.320 ; gain = 550.289
+INFO: [Timing 38-2] Deriving generated clocks [E:/Math_work/mb_adc/mb_adc.srcs/sources_1/bd/adc_rx/ip/adc_rx_clk_wiz_1_0/adc_rx_clk_wiz_1_0.xdc:57]
+Finished Parsing XDC File [E:/Math_work/mb_adc/mb_adc.runs/impl_1/.Xil/Vivado-11428-arm-14/dcp1/adc_rx_wrapper_early.xdc]
+Parsing XDC File [E:/Math_work/mb_adc/mb_adc.runs/impl_1/.Xil/Vivado-11428-arm-14/dcp1/adc_rx_wrapper.xdc]
+Finished Parsing XDC File [E:/Math_work/mb_adc/mb_adc.runs/impl_1/.Xil/Vivado-11428-arm-14/dcp1/adc_rx_wrapper.xdc]
+Reading XDEF placement.
+Reading placer database...
+Reading XDEF routing.
+Read XDEF File: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.270 . Memory (MB): peak = 1243.555 ; gain = 5.230
+Restored from archive | CPU: 0.000000 secs | Memory: 0.000000 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.270 . Memory (MB): peak = 1243.555 ; gain = 5.230
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 96 instances were transformed.
+  LUT6_2 => LUT6_2 (LUT5, LUT6): 79 instances
+  RAM32M => RAM32M (RAMD32, RAMD32, RAMD32, RAMD32, RAMD32, RAMD32, RAMS32, RAMS32): 16 instances
+  SRLC16E => SRL16E: 1 instances
+
+INFO: [Project 1-604] Checkpoint was created with Vivado v2017.4.1 (64-bit) build 2117270
+open_checkpoint: Time (s): cpu = 00:00:16 ; elapsed = 00:00:17 . Memory (MB): peak = 1243.555 ; gain = 1009.301
+Command: write_bitstream -force adc_rx_wrapper.bit
+Attempting to get a license for feature 'Implementation' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7z020'
+Running DRC as a precondition to command write_bitstream
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/Vivado/2017.4/data/ip'.
+INFO: [DRC 23-27] Running DRC with 2 threads
+WARNING: [DRC ZPS7-1] PS7 block required: The PS7 cell must be used in this Zynq design in order to enable correct default configuration.
+INFO: [Vivado 12-3199] DRC finished with 0 Errors, 1 Warnings
+INFO: [Vivado 12-3200] Please refer to the DRC report (report_drc) for more information.
+INFO: [Memdata 28-144] Successfully populated the BRAM INIT strings from the following elf files: E:/Math_work/mb_adc/mb_adc.sdk/mbadc/Debug/mbadc.elf 
+INFO: [Project 1-821] Please set project.enableDesignId to be 'true'.
+INFO: [Designutils 20-2272] Running write_bitstream with 2 threads.
+Loading data files...
+Loading site data...
+Loading route data...
+Processing options...
+Creating bitmap...
+Creating bitstream...
+Writing bitstream ./adc_rx_wrapper.bit...
+INFO: [Vivado 12-1842] Bitgen Completed Successfully.
+INFO: [Common 17-83] Releasing license: Implementation
+21 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
+write_bitstream completed successfully
+write_bitstream: Time (s): cpu = 00:00:15 ; elapsed = 00:00:12 . Memory (MB): peak = 1706.730 ; gain = 462.578
+INFO: [Common 17-206] Exiting Vivado at Tue Jun 24 16:31:53 2025...
