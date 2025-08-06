@@ -60,18 +60,17 @@ proc step_failed { step } {
   close $ch
 }
 
-set_msg_config -id {HDL-1065} -limit 10000
 
 start_step write_bitstream
 set ACTIVE_STEP write_bitstream
 set rc [catch {
   create_msg_db write_bitstream.pb
   open_checkpoint adc_rx_wrapper_routed.dcp
-  set_property webtalk.parent_dir E:/Math_work/mb_adc/mb_adc.cache/wt [current_project]
+  set_property webtalk.parent_dir E:/X/mb_adc/mb_adc.cache/wt [current_project]
   set_property XPM_LIBRARIES {XPM_CDC XPM_MEMORY} [current_project]
-  add_files E:/Math_work/mb_adc/mb_adc.sdk/mbadc/Debug/mbadc.elf
-  set_property SCOPED_TO_REF adc_rx [get_files -all E:/Math_work/mb_adc/mb_adc.sdk/mbadc/Debug/mbadc.elf]
-  set_property SCOPED_TO_CELLS microblaze_0 [get_files -all E:/Math_work/mb_adc/mb_adc.sdk/mbadc/Debug/mbadc.elf]
+  add_files E:/X/mb_adc/mb_adc.sdk/mbadc/Debug/mbadc.elf
+  set_property SCOPED_TO_REF adc_rx [get_files -all E:/X/mb_adc/mb_adc.sdk/mbadc/Debug/mbadc.elf]
+  set_property SCOPED_TO_CELLS microblaze_0 [get_files -all E:/X/mb_adc/mb_adc.sdk/mbadc/Debug/mbadc.elf]
   catch { write_mem_info -force adc_rx_wrapper.mmi }
   catch { write_bmm -force adc_rx_wrapper_bd.bmm }
   write_bitstream -force adc_rx_wrapper.bit 

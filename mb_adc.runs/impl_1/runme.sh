@@ -24,7 +24,7 @@ else
 fi
 export LD_LIBRARY_PATH
 
-HD_PWD='E:/Math_work/mb_adc/mb_adc.runs/impl_1'
+HD_PWD='E:/X/mb_adc/mb_adc.runs/impl_1'
 cd "$HD_PWD"
 
 HD_LOG=runme.log
